@@ -75,7 +75,7 @@
         <a href="#" class="flex items-center gap-3">
 
           <img
-            src="/assets/images/bsj_automation_technology_logo.png"
+            src="./assets/images/bsj_automation_technology_logo.png"
             alt="BSJ Automation Technology"
             class="h-12 w-auto object-contain"
           >
@@ -251,6 +251,74 @@
   </section>
 
 
+  <!-- PRODUCT DETAILS MODAL -->
+  <div
+    id="productDetailsModal"
+    class="hidden fixed inset-0 z-[60] overflow-y-auto p-4 sm:p-6"
+    aria-hidden="true">
+
+    <div id="productDetailsBackdrop"
+      class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm">
+    </div>
+
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="productDetailsTitle"
+      class="relative mx-auto my-6 w-full max-w-6xl overflow-hidden rounded-2xl bg-white shadow-2xl md:my-12">
+
+      <button
+        id="productDetailsClose"
+        type="button"
+        aria-label="Close product details"
+        class="absolute right-4 top-4 z-10 flex h-11 w-11 items-center justify-center rounded-full bg-white text-2xl font-bold text-brand-navy shadow-lg transition hover:bg-slate-100 focus:outline-none focus:ring-4 focus:ring-blue-200">
+        ×
+      </button>
+
+      <div class="grid lg:grid-cols-2">
+
+        <div class="min-h-[340px] bg-slate-100 p-6 sm:p-10 lg:min-h-[680px]">
+          <img
+            id="productDetailsImage"
+            src=""
+            alt=""
+            class="h-full w-full object-contain">
+        </div>
+
+        <div class="p-7 sm:p-10 lg:p-12">
+
+          <p class="text-xs font-extrabold uppercase tracking-[.2em] text-brand-blue">
+            BSJ Industrial Equipment
+          </p>
+
+          <h2
+            id="productDetailsTitle"
+            class="mt-4 text-3xl font-extrabold leading-tight text-brand-navy">
+          </h2>
+
+          <div class="mt-8">
+            <h3 class="text-lg font-extrabold text-brand-navy">Features</h3>
+            <ul id="productDetailsFeatures"
+              class="mt-4 space-y-3 text-sm leading-7 text-slate-600">
+            </ul>
+          </div>
+
+          <div class="mt-9">
+            <h3 class="text-lg font-extrabold text-brand-navy">Specifications</h3>
+            <dl id="productDetailsSpecifications"
+              class="mt-4 overflow-hidden rounded-xl border border-slate-200">
+            </dl>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
   <!-- INDUSTRIES -->
   <section id="industries" class="py-24 bg-white">
 
@@ -371,7 +439,7 @@
         <div>
 
           <img
-            src="/assets/images/bsj_automation_technology_logo.png"
+            src="./assets/images/bsj_automation_technology_logo.png"
             alt="BSJ Automation Technology"
             class="h-14 w-auto object-contain mb-6"
           >
@@ -450,169 +518,39 @@
   <script>
 
     // =====================================
+    // =====================================
     // PRODUCT DATA
-    // Names follow the BSJ catalogue list.
+    // Loaded from the JSON catalogue data file.
     // =====================================
 
-    const products = [
+    let products = [];
 
-      {
-        id: "hrtc",
-        name: "HRTC Hot Runner Temperature Controller",
-        category: "temperature",
-        categoryName: "Temperature Controller",
-        image: "/assets/images/53.jpg",
-        imageAlt: "HRTC Hot Runner Temperature Controller"
-      },
+    async function loadProductData() {
+      try {
+        const response = await fetch("./assets/data/industrial-auxiliary-equipment.json");
 
-      {
-        id: "water",
-        name: "Water-Type Mold Temperature Controller",
-        category: "temperature",
-        categoryName: "Mold Temperature Controller",
-        image: "/assets/images/54.jpg",
-        imageAlt: "Water-Type Mold Temperature Controller"
-      },
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
 
-      {
-        id: "oil",
-        name: "Oil-Type Mold Temperature Controller",
-        category: "temperature",
-        categoryName: "Mold Temperature Controller",
-        image: "/assets/images/55.jpg",
-        imageAlt: "Oil-Type Mold Temperature Controller"
-      },
+        const data = await response.json();
 
-      {
-        id: "nd",
-        name: "ND Series Honeycomb Rotor Dehumidifier",
-        category: "dehumidifier",
-        categoryName: "Plastic Material Dehumidifier",
-        image: "/assets/images/63.jpg",
-        imageAlt: "ND Series Honeycomb Rotor Dehumidifier"
-      },
+        if (!data || !Array.isArray(data.products)) {
+          throw new Error("Invalid product catalogue format");
+        }
 
-      {
-        id: "nsd",
-        name: "NSD Series Three-in-One Dehumidifying, Drying and Feeding Machine",
-        category: "dehumidifier",
-        categoryName: "Dehumidifier / Dryer / Feeder",
-        image: "/assets/images/69.jpg",
-        imageAlt: "NSD Series Three-in-One Machine"
-      },
+        products = data.products;
+        renderProducts();
 
-      {
-        id: "standard-hopper-dryer",
-        name: "Standard Hopper Dryer",
-        category: "dryer",
-        categoryName: "Plastic Material Dryer",
-        image: "/assets/images/72.jpg",
-        imageAlt: "Standard Hopper Dryer"
-      },
-
-      {
-        id: "stainless-hopper-dryer",
-        name: "Stainless Steel Hopper Dryer",
-        category: "dryer",
-        categoryName: "Plastic Material Dryer",
-        image: "/assets/images/73.jpg",
-        imageAlt: "Stainless Steel Hopper Dryer"
-      },
-
-      {
-        id: "nal",
-        name: "NAL Suction Machine Series",
-        category: "loader",
-        categoryName: "Automatic Material Loader",
-        image: null,
-        imageAlt: "NAL Suction Machine Series"
-      },
-
-      {
-        id: "chiller",
-        name: "Industrial Chiller Series",
-        category: "chiller",
-        categoryName: "Industrial Chiller",
-        image: "/assets/images/65.jpg",
-        imageAlt: "Industrial Chiller Series"
-      },
-
-      {
-        id: "npm",
-        name: "NPM Low Speed Granulators",
-        category: "granulator",
-        categoryName: "Plastic Granulator",
-        image: null,
-        imageAlt: "NPM Low Speed Granulators"
-      },
-
-      {
-        id: "medium-speed-pulverizer",
-        name: "Medium Speed Pulverizer",
-        category: "granulator",
-        categoryName: "Plastic Granulator / Pulverizer",
-        image: null,
-        imageAlt: "Medium Speed Pulverizer"
-      },
-
-      {
-        id: "strong-fast-granulators",
-        name: "Strong & Fast Granulators",
-        category: "granulator",
-        categoryName: "Plastic Granulator",
-        image: "/assets/images/56.jpg",
-        imageAlt: "Strong and Fast Granulators"
-      },
-
-      {
-        id: "color-volume-masterbatch",
-        name: "Color Volume Masterbatch Measuring Machine",
-        category: "dosing",
-        categoryName: "Volumetric Doser",
-        image: null,
-        imageAlt: "Color Volume Masterbatch Measuring Machine"
-      },
-
-      {
-        id: "vibrating-screener",
-        name: "Vibrating Screener",
-        category: "mixing",
-        categoryName: "Material Screening Equipment",
-        image: null,
-        imageAlt: "Vibrating Screener"
-      },
-
-      {
-        id: "horizontal-color-mixer",
-        name: "Horizontal Color Mixer",
-        category: "mixing",
-        categoryName: "Plastic Material Mixer",
-        image: null,
-        imageAlt: "Horizontal Color Mixer"
-      },
-
-      {
-        id: "vertical-color-mixer",
-        name: "Vertical Color Mixer",
-        category: "mixing",
-        categoryName: "Plastic Material Mixer",
-        image: null,
-        imageAlt: "Vertical Color Mixer"
-      },
-
-      {
-        id: "vertical-stirrer",
-        name: "Vertical Stirrer",
-        category: "mixing",
-        categoryName: "Plastic Material Mixer",
-        image: null,
-        imageAlt: "Vertical Stirrer"
+      } catch (error) {
+        console.error("Unable to load the product catalogue:", error);
+        productCount.textContent = "Product data unavailable";
+        noProducts.querySelector("p").textContent = "Unable to load product data.";
+        noProducts.classList.remove("hidden");
       }
+    }
 
-    ];
 
-
-    // =====================================
     // PRODUCT CARD
     // =====================================
 
@@ -671,15 +609,17 @@ function createProductCard(product) {
         </h3>
 
         <!-- BUTTON BELOW TITLE -->
-        <a
-          href="mailto:info@bsjinida.com?subject=${encodeURIComponent("Product Enquiry: " + product.name)}"
-          class="mt-6 inline-flex items-center justify-center gap-3 bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm px-6 py-4 rounded-lg whitespace-nowrap transition-all duration-300">
+        <button
+          type="button"
+          data-product-details="${product.id}"
+          aria-haspopup="dialog"
+          class="mt-6 inline-flex items-center justify-center gap-3 bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm px-6 py-4 rounded-lg whitespace-nowrap transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-blue-200">
 
           View Details
 
           <span class="text-brand-amber text-lg">→</span>
 
-        </a>
+        </button>
 
         <div class="h-1 w-16 bg-brand-amber mt-7 transition-all duration-500 group-hover:w-28"></div>
 
@@ -721,7 +661,80 @@ function createProductCard(product) {
 
     productCategory.addEventListener("change", renderProducts);
 
-    renderProducts();
+    loadProductData();
+
+
+    // =====================================
+    // PRODUCT DETAILS MODAL
+    // =====================================
+
+    const productDetailsModal = document.getElementById("productDetailsModal");
+    const productDetailsBackdrop = document.getElementById("productDetailsBackdrop");
+    const productDetailsClose = document.getElementById("productDetailsClose");
+    const productDetailsTitle = document.getElementById("productDetailsTitle");
+    const productDetailsImage = document.getElementById("productDetailsImage");
+    const productDetailsFeatures = document.getElementById("productDetailsFeatures");
+    const productDetailsSpecifications = document.getElementById("productDetailsSpecifications");
+    let previouslyFocusedElement = null;
+
+    function openProductDetails(productId) {
+      const product = products.find(item => item.id === productId);
+      const details = product;
+
+      if (!product || !details) {
+        console.error("Product details were not found:", productId);
+        return;
+      }
+
+      previouslyFocusedElement = document.activeElement;
+      productDetailsTitle.textContent = product.name;
+      productDetailsImage.src = product.image;
+      productDetailsImage.alt = product.imageAlt;
+      productDetailsFeatures.innerHTML = details.features.map(feature => `
+        <li class="flex gap-3">
+          <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-brand-amber"></span>
+          <span>${feature}</span>
+        </li>
+      `).join("");
+      productDetailsSpecifications.innerHTML = details.specifications.map(([label, value]) => `
+        <div class="grid grid-cols-1 gap-1 px-4 py-3 text-sm even:bg-slate-50 sm:grid-cols-2 sm:gap-4">
+          <dt class="font-bold text-brand-navy">${label}</dt>
+          <dd class="text-slate-600">${value}</dd>
+        </div>
+      `).join("");
+
+      productDetailsModal.classList.remove("hidden");
+      productDetailsModal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("overflow-hidden");
+      productDetailsClose.focus();
+    }
+
+    function closeProductDetails() {
+      productDetailsModal.classList.add("hidden");
+      productDetailsModal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("overflow-hidden");
+
+      if (previouslyFocusedElement) {
+        previouslyFocusedElement.focus();
+      }
+    }
+
+    productGrid.addEventListener("click", event => {
+      const detailsButton = event.target.closest("[data-product-details]");
+
+      if (detailsButton) {
+        openProductDetails(detailsButton.dataset.productDetails);
+      }
+    });
+
+    productDetailsClose.addEventListener("click", closeProductDetails);
+    productDetailsBackdrop.addEventListener("click", closeProductDetails);
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && productDetailsModal.getAttribute("aria-hidden") === "false") {
+        closeProductDetails();
+      }
+    });
 
 
     // =====================================

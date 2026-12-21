@@ -1,0 +1,872 @@
+{
+  "products": [
+    {
+      "id": "hrtc",
+      "name": "HRTC Hot Runner Temperature Controller",
+      "category": "temperature",
+      "categoryName": "Temperature Controller",
+      "image": "./assets/images/53.jpg",
+      "imageAlt": "HRTC Hot Runner Temperature Controller",
+      "features": [
+        "Supports J or K type thermocouples.",
+        "Temperature control range from 45°C to 550°C.",
+        "Dynamic cold-junction compensation.",
+        "CMMR noise rejection greater than 100 dB.",
+        "10 Hz sampling with ±0.5°C temperature stability."
+      ],
+      "specifications": [
+        [
+          "Ambient temperature",
+          "0°C to 55°C"
+        ],
+        [
+          "Relative humidity",
+          "10% to 95%"
+        ],
+        [
+          "Transmit temperature",
+          "-40°C to 70°C"
+        ],
+        [
+          "Power supply",
+          "AC 185-245 V, 50/60 Hz"
+        ],
+        [
+          "Temperature test precision",
+          "±1%"
+        ],
+        [
+          "Repeat test precision",
+          "±0.1%"
+        ],
+        [
+          "Single-point load",
+          "15 A / 3500 W at 220 V"
+        ]
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water-Type Mold Temperature Controller",
+      "category": "temperature",
+      "categoryName": "Mold Temperature Controller",
+      "image": "./assets/images/54.jpg",
+      "imageAlt": "Water-Type Mold Temperature Controller",
+      "features": [
+        "Electronic control panel is isolated from the machine body.",
+        "Safety protection and error indication are easy to maintain.",
+        "Imported high-class components provide long service life.",
+        "Rapid heating and cooling keeps temperature accurate to ±0.1°C.",
+        "Unique heating design supports efficient power saving.",
+        "304 stainless steel pipelines provide even heating and low resistance.",
+        "Automatic air-exhausting function after startup."
+      ],
+      "specifications": [
+        [
+          "Series",
+          "GWF mold thermostat"
+        ],
+        [
+          "Heat transfer media",
+          "Water"
+        ],
+        [
+          "Maximum temperature",
+          "120°C"
+        ],
+        [
+          "Heating power",
+          "6, 9 or 12 kW"
+        ],
+        [
+          "Pump power",
+          "0.37 or 0.75 kW"
+        ],
+        [
+          "Maximum pump flow",
+          "42 or 56 L/min"
+        ],
+        [
+          "Pump head",
+          "28 or 38 m"
+        ],
+        [
+          "Interfaces",
+          "Two in/two out or four in/four out"
+        ],
+        [
+          "Dimensions",
+          "67 × 30 × 66 cm to 90 × 40 × 98 cm"
+        ],
+        [
+          "Weight",
+          "50 to 58 kg"
+        ]
+      ]
+    },
+    {
+      "id": "oil",
+      "name": "Oil-Type Mold Temperature Controller",
+      "category": "temperature",
+      "categoryName": "Mold Temperature Controller",
+      "image": "./assets/images/55.jpg",
+      "imageAlt": "Oil-Type Mold Temperature Controller",
+      "features": [
+        "Uses oil as the heat transfer medium for indirect heat exchange.",
+        "Electronic control panel is isolated from the machine body.",
+        "Safety protection and error indication are easy to maintain.",
+        "Imported high-class components provide long service life.",
+        "Rapid heating and cooling keeps temperature accurate to ±0.1°C.",
+        "304 stainless steel pipelines provide even heating and low resistance.",
+        "Automatic air exhaust and air-blowing return-oil functions."
+      ],
+      "specifications": [
+        [
+          "Series",
+          "NTO oil temperature machine"
+        ],
+        [
+          "Models",
+          "NTO-6, NTO-12, NTO-18 and NTO-24"
+        ],
+        [
+          "Temperature range",
+          "40°C to 200°C"
+        ],
+        [
+          "Temperature accuracy",
+          "±1°C"
+        ],
+        [
+          "Cooling medium",
+          "High-temperature heat-transfer oil"
+        ],
+        [
+          "Heating power",
+          "9 to 24 kW"
+        ],
+        [
+          "Pump power",
+          "0.75 to 3.75 kW"
+        ],
+        [
+          "Pump flow",
+          "56 to 370 L/min"
+        ],
+        [
+          "Power supply",
+          "AC 220-380 V, 50 Hz"
+        ],
+        [
+          "Dimensions",
+          "690 × 260 × 600 mm to 870 × 600 × 800 mm"
+        ]
+      ]
+    },
+    {
+      "id": "nd",
+      "name": "ND Series Honeycomb Rotor Dehumidifier",
+      "category": "dehumidifier",
+      "categoryName": "Plastic Material Dehumidifier",
+      "image": "./assets/images/59.jpg",
+      "imageAlt": "ND Series Honeycomb Rotor Dehumidifier",
+      "features": [
+        "PID temperature control precisely regulates regeneration temperature.",
+        "Supports optional drying-temperature settings with a raw-material hopper.",
+        "Built-in return-air filters protect the honeycomb rotor from dust."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "ND-50 to ND-1000"
+        ],
+        [
+          "Dehumidification volume",
+          "50 to 1000 m³/h"
+        ],
+        [
+          "Desiccant motor",
+          "0.37 to 11.5 kW"
+        ],
+        [
+          "Regeneration motor",
+          "0.18 to 3.7 kW"
+        ],
+        [
+          "Regeneration heater",
+          "2.5 to 18 kW"
+        ],
+        [
+          "Voltage",
+          "220-450 V"
+        ],
+        [
+          "Overall size",
+          "735 × 765 × 1580 mm to 1250 × 1250 × 2200 mm"
+        ],
+        [
+          "Weight",
+          "123 to 430 kg"
+        ]
+      ]
+    },
+    {
+      "id": "nsd",
+      "name": "NSD Series Honeycomb Rotor Dehumidifier",
+      "category": "dehumidifier",
+      "categoryName": "Dehumidifier / Dryer / Feeder",
+      "image": "./assets/images/nsd-series-honeycomb-rotor-dehumidifier.jpg",
+      "imageAlt": "NSD Series Three-in-One Machine",
+      "features": [
+        "High degree of automation reduces operator workload.",
+        "Japanese ceramic-fiber honeycomb rotor provides stable dehumidification.",
+        "Dehumidification, drying and feeding operate independently.",
+        "Drying and regeneration temperatures use PID control.",
+        "PLC touch screen provides clear, easy operation.",
+        "Complete protection circuits include shutdown-delay dehumidification."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "25 kg to 1000 kg hopper capacity"
+        ],
+        [
+          "Hopper capacity",
+          "25 to 1000 kg"
+        ],
+        [
+          "Dehumidifying air flow",
+          "50 to 800 m³/h"
+        ],
+        [
+          "Drying heater power",
+          "3.5 to 30 kW"
+        ],
+        [
+          "Drying fan power",
+          "0.37 to 9 kW"
+        ],
+        [
+          "Regeneration heater power",
+          "2 to 18 kW"
+        ],
+        [
+          "Loading fan power",
+          "1.1 to 4 kW"
+        ],
+        [
+          "Power supply",
+          "3-phase 380 V, 50 Hz"
+        ],
+        [
+          "Overall dimensions",
+          "65 × 115 × 140 cm to 164 × 260 × 332 cm"
+        ]
+      ]
+    },
+    {
+      "id": "standard-hopper-dryer",
+      "name": "Standard Hopper Dryer",
+      "category": "dryer",
+      "categoryName": "Plastic Material Dryer",
+      "image": "./assets/images/45.jpg",
+      "imageAlt": "Standard Hopper Dryer",
+      "features": [
+        "Improved generation design considers environmental factors.",
+        "Heat recycling reduces heat loss and saves electricity.",
+        "Concentrated thermal energy speeds moisture removal.",
+        "Airtight design filters powder during drying cycles.",
+        "High-temperature filter withstands demanding drying conditions.",
+        "150°C temperature setting with durable blower operation."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "NHD-12E to NHD-1500E"
+        ],
+        [
+          "Capacity",
+          "12 to 1500 kg"
+        ],
+        [
+          "Heating power",
+          "1.8 to 50 kW"
+        ],
+        [
+          "Blower power",
+          "50 to 3000 W"
+        ],
+        [
+          "Power supply",
+          "220 V single-phase or 380 V three-phase"
+        ],
+        [
+          "Dimensions",
+          "63 × 40 × 83 cm to 204 × 142 × 319 cm"
+        ],
+        [
+          "Weight",
+          "32 to 800 kg"
+        ]
+      ]
+    },
+    {
+      "id": "stainless-hopper-dryer",
+      "name": "Stainless Steel Hopper Dryer",
+      "category": "dryer",
+      "categoryName": "Plastic Material Dryer",
+      "image": "./assets/images/46.jpg",
+      "imageAlt": "Stainless Steel Hopper Dryer",
+      "features": [
+        "All parts contacting raw material are made of stainless steel.",
+        "Material inlet cover allows easy suction-machine installation.",
+        "Hot-air down-blowing and whirlwind exhaust provide uniform drying.",
+        "Optional 7-day timer supports automatic switching.",
+        "Adjustable overheat safeguard.",
+        "Standard external insulated power supply.",
+        "Circuit design meets CE safety standards."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "NDH-5S to NDH-1000S"
+        ],
+        [
+          "Barrel capacity",
+          "5 to 1000 kg"
+        ],
+        [
+          "Motor power",
+          "50 to 2730 W"
+        ],
+        [
+          "Heating power",
+          "1.7 to 32 kW"
+        ],
+        [
+          "Drying temperature",
+          "150°C standard; 200°C optional"
+        ],
+        [
+          "Power supply",
+          "220-450 V"
+        ],
+        [
+          "Outlet caliber",
+          "2 to 5 inches"
+        ],
+        [
+          "Weight",
+          "25 to 520 kg"
+        ]
+      ]
+    },
+    {
+      "id": "nal",
+      "name": "NAL Suction Machine Series",
+      "category": "loader",
+      "categoryName": "Automatic Material Loader",
+      "image": "./assets/images/69.jpg",
+      "imageAlt": "NAL Suction Machine Series",
+      "features": [
+        "Compact host and hopper can be placed directly on a dryer.",
+        "Separate host and hopper design is safe and convenient.",
+        "Independent filter device allows easy dust removal.",
+        "Stainless steel hopper.",
+        "Microcomputer control program.",
+        "Material-shortage and overload alarms."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "NAL-300G, 700G, 800G, 3HP, 5HP, 7.5HP, 10HP and 15HP"
+        ],
+        [
+          "Conveying capacity",
+          "350 to 1000 kg/h"
+        ],
+        [
+          "Loading distance",
+          "4 to 24 m"
+        ],
+        [
+          "Static wind pressure",
+          "1300 to 2800 mm H₂O"
+        ],
+        [
+          "Hopper volume",
+          "4 to 113 L"
+        ],
+        [
+          "Conveying tube",
+          "Φ38 mm to Φ63 mm"
+        ],
+        [
+          "Dimensions",
+          "34 × 34 × 59 cm to 210 × 68 × 80 cm"
+        ],
+        [
+          "Weight",
+          "12 to 228 kg"
+        ]
+      ]
+    },
+    {
+      "id": "chiller",
+      "name": "Industrial Chiller Series",
+      "category": "chiller",
+      "categoryName": "Industrial Chiller",
+      "image": "./assets/images/65.jpg",
+      "imageAlt": "Industrial Chiller Series",
+      "features": [
+        "High-quality imported compressor with built-in safety protection.",
+        "Stainless steel water-tank evaporator with automatic replenishment.",
+        "High-efficiency threaded copper-tube condenser.",
+        "Precision electronic temperature control from 5°C to 25°C.",
+        "Optional imported high-efficiency water pump."
+      ],
+      "specifications": [
+        [
+          "Water chiller models",
+          "3HP to 60HP"
+        ],
+        [
+          "Air chiller models",
+          "1HP to 60HP"
+        ],
+        [
+          "Refrigerant",
+          "R407C"
+        ],
+        [
+          "Compressor power",
+          "0.75 to 45 kW"
+        ],
+        [
+          "Refrigeration capacity",
+          "2.75 to 180 kW"
+        ],
+        [
+          "Water pump power",
+          "0.37 to 5.5 kW"
+        ],
+        [
+          "Water tank capacity",
+          "60 to 650 L"
+        ],
+        [
+          "Dimensions",
+          "87 × 55 × 100 cm to 260 × 105 × 170 cm"
+        ],
+        [
+          "Weight",
+          "130 to 1100 kg"
+        ]
+      ]
+    },
+    {
+      "id": "npm",
+      "name": "NPM Low Speed Granulators",
+      "category": "granulator",
+      "categoryName": "Plastic Granulator",
+      "image": "./assets/images/47.jpg",
+      "imageAlt": "NPM Low Speed Granulators",
+      "features": [
+        "Integrated tooth and claw knife performs coarse and fine crushing.",
+        "New trapezoidal tooth cutter improves force distribution and service life.",
+        "Coupling connects the motor and main shaft for stable torque.",
+        "Microcomputer detects obstacles and automatically reverses and resets.",
+        "Rigid structure saves space and allows convenient cleaning.",
+        "Stainless steel feed box is durable and pollution-free.",
+        "No-screen design produces uniform particles with little powder.",
+        "Easy-opening chamber supports quick cleaning."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "PQ-MS1HP to PQ-MS5HP"
+        ],
+        [
+          "Feed inlet",
+          "320 × 255 mm to 485 × 395 mm"
+        ],
+        [
+          "Motor power",
+          "1.1 to 4 kW"
+        ],
+        [
+          "Pineapple knives",
+          "3 or 4"
+        ],
+        [
+          "S-knives",
+          "2 or 3"
+        ],
+        [
+          "Particle size",
+          "5 to 9 mm"
+        ],
+        [
+          "Spindle speed",
+          "40 r/min"
+        ],
+        [
+          "Noise",
+          "60 to 70 dB"
+        ],
+        [
+          "Dimensions",
+          "50 × 90 × 130 cm to 63 × 130 × 151 cm"
+        ],
+        [
+          "Weight",
+          "235 to 480 kg"
+        ]
+      ]
+    },
+    {
+      "id": "medium-speed-pulverizer",
+      "name": "Medium Speed Pulverizer",
+      "category": "granulator",
+      "categoryName": "Plastic Granulator / Pulverizer",
+      "image": "./assets/images/medium-speed-pulverizer.jpg",
+      "imageAlt": "Medium Speed Pulverizer",
+      "features": [
+        "New claw-type tool improves cutting clearance and stability.",
+        "Low-speed rotation supports smooth, stable milling.",
+        "Aggregate-box crushing chamber prevents material clamping.",
+        "Optimized design reduces grinding vibration.",
+        "Low-speed crushing produces less dust.",
+        "Sound-insulation enclosure reduces noise.",
+        "Easy-disassembly design saves maintenance time.",
+        "Mobile bottom casters support convenient movement."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "NPZ-2000, NPZ-3000, NPZ-5000 and NPZ-8000"
+        ],
+        [
+          "Power",
+          "2.2 to 7.5 kW"
+        ],
+        [
+          "Rotor diameter",
+          "185 or 300 mm"
+        ],
+        [
+          "Rotor width",
+          "335 to 600 mm"
+        ],
+        [
+          "Rotor speed",
+          "150 r/min"
+        ],
+        [
+          "Moving knives",
+          "24 to 45"
+        ],
+        [
+          "Fixed knives",
+          "8 to 15"
+        ],
+        [
+          "Crushing capacity",
+          "50 to 600 kg/h"
+        ],
+        [
+          "Body size",
+          "800 × 435 × 1230 mm to 1450 × 900 × 1600 mm"
+        ],
+        [
+          "Weight",
+          "215 to 810 kg"
+        ]
+      ]
+    },
+    {
+      "id": "strong-fast-granulators",
+      "name": "Strong & Fast Granulators",
+      "category": "granulator",
+      "categoryName": "Plastic Granulator",
+      "image": "./assets/images/strong-fast-granulators.jpg",
+      "imageAlt": "Strong and Fast Granulators",
+      "features": [
+        "Steel body structure is solid and durable.",
+        "Claw, flat and blade cutter types support varied materials.",
+        "Load-type bearings and oil seals prevent vibration, noise and oil pollution.",
+        "Directly installed cutter system supports safe operation.",
+        "Power-saving design provides good crushing performance.",
+        "Touch operation and quick feeding support convenient use."
+      ],
+      "specifications": [
+        [
+          "Claw cutter models",
+          "NPC-250 to NPC-790"
+        ],
+        [
+          "Blade cutter models",
+          "NGP-230 to NGP-800"
+        ],
+        [
+          "Crushing chamber",
+          "290 × 220 mm to 720 × 500 mm"
+        ],
+        [
+          "Crushing capacity",
+          "100 to 1800 kg/h"
+        ],
+        [
+          "Power",
+          "4 to 37 kW"
+        ],
+        [
+          "Dimensions",
+          "98 × 67 × 109 cm to 180 × 142 × 207 cm"
+        ],
+        [
+          "Net weight",
+          "350 to 3200 kg"
+        ]
+      ]
+    },
+    {
+      "id": "color-volume-masterbatch",
+      "name": "Color Volume Masterbatch Measuring Machine",
+      "category": "dosing",
+      "categoryName": "Volumetric Doser",
+      "image": "./assets/images/color-volume-masterbatch-measuring-machine.jpg",
+      "imageAlt": "Color Volume Masterbatch Measuring Machine",
+      "features": [
+        "All-stainless-steel construction provides long service life.",
+        "Microprocessor controller.",
+        "Quick-change design allows fast screw and casing replacement.",
+        "Removable metering station prevents material leakage.",
+        "Precision screw and casing provide accurate color-masterbatch dosing.",
+        "Circuit design meets CE safety requirements."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "PQ-20-1, PQ-16-1, PQ-12-1 and dual-color variants"
+        ],
+        [
+          "Power supply",
+          "1-phase 220 V, 50 Hz"
+        ],
+        [
+          "Stepper motor",
+          "86 or 86 × 2"
+        ],
+        [
+          "Mixing power",
+          "40 W"
+        ],
+        [
+          "Screw model",
+          "24, 16 or 12"
+        ],
+        [
+          "Dosing output",
+          "0.3 to 14 kg/h"
+        ],
+        [
+          "Hopper capacity",
+          "9 L or 9 × 2 L"
+        ],
+        [
+          "Dimensions",
+          "570 × 570 × 280 mm"
+        ],
+        [
+          "Net weight",
+          "27 to 38 kg"
+        ]
+      ]
+    },
+    {
+      "id": "vibrating-screener",
+      "name": "Vibrating Screener",
+      "category": "mixing",
+      "categoryName": "Material Screening Equipment",
+      "image": "./assets/images/vibrating-screener.jpg",
+      "imageAlt": "Vibrating Screener",
+      "features": [
+        "Suitable for grain, powder and liquid filtration.",
+        "Tie-in hopper installation suits granulator use.",
+        "All material-contact parts are stainless steel.",
+        "One-side sieve-bed tilt provides effective filtration.",
+        "Available sieve apertures include Φ7, Φ3 and Φ2 mm.",
+        "Bottom springs absorb more than 98% of vibration noise.",
+        "Parts and specifications can be produced to customer demand."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "DVL-S1-1, DVL-S1-2, DVL-S2-1 and DVL-S2-2"
+        ],
+        [
+          "Processing capacity",
+          "300 to 500 kg/h"
+        ],
+        [
+          "Motor power",
+          "1/8 HP or 1/4 HP"
+        ],
+        [
+          "Screen size",
+          "1170 × 415 mm to 1300 × 415 mm"
+        ],
+        [
+          "Screen layers",
+          "2"
+        ],
+        [
+          "Dimensions",
+          "1420 × 700 × 1570 mm to 1650 × 700 × 1600 mm"
+        ]
+      ]
+    },
+    {
+      "id": "horizontal-color-mixer",
+      "name": "Horizontal Color Mixer",
+      "category": "mixing",
+      "categoryName": "Plastic Material Mixer",
+      "image": "./assets/images/horizontal-color-mixer.jpg",
+      "imageAlt": "Horizontal Color Mixer",
+      "features": [
+        "Stainless steel bucket is easy to clean and avoids rust.",
+        "Bucket tilts 100° for easy unloading.",
+        "Chain safety protection improves operator and machine safety.",
+        "Timer allows mixing time from 0 to 30 minutes."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "100 kg, 150 kg and 200 kg"
+        ],
+        [
+          "Power",
+          "2.2 to 4 kW"
+        ],
+        [
+          "Capacity",
+          "100 to 200 kg"
+        ],
+        [
+          "Power supply",
+          "380 V"
+        ],
+        [
+          "Speed",
+          "47 r/min"
+        ],
+        [
+          "Dimensions",
+          "75 × 110 × 125 cm to 85 × 138 × 143 cm"
+        ],
+        [
+          "Net weight",
+          "280 to 500 kg"
+        ]
+      ]
+    },
+    {
+      "id": "vertical-color-mixer",
+      "name": "Vertical Color Mixer",
+      "category": "mixing",
+      "categoryName": "Plastic Material Mixer",
+      "image": "./assets/images/vertical-color-mixer.jpg",
+      "imageAlt": "Vertical Color Mixer",
+      "features": [
+        "Four-wheel upright design is compact and easy to move.",
+        "Cycloidal pin gear motor provides low noise and durability.",
+        "Complete uniform mixing is achieved in a short time.",
+        "Stamped lid and barrel bottom provide precise fit and durability.",
+        "Timer allows mixing time from 0 to 30 minutes."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "50, 100, 150 and 200 kg"
+        ],
+        [
+          "Power",
+          "1.5 to 7.5 kW"
+        ],
+        [
+          "Capacity",
+          "50 to 200 kg"
+        ],
+        [
+          "Power supply",
+          "3-phase 380 V, 50 Hz"
+        ],
+        [
+          "Speed",
+          "80 r/min"
+        ],
+        [
+          "Dimensions",
+          "80 × 80 × 100 cm to 115 × 115 × 138 cm"
+        ],
+        [
+          "Net weight",
+          "90 to 230 kg"
+        ]
+      ]
+    },
+    {
+      "id": "vertical-stirrer",
+      "name": "Vertical Stirrer",
+      "category": "mixing",
+      "categoryName": "Plastic Material Mixer",
+      "image": "./assets/images/vertical-stirrer.jpg",
+      "imageAlt": "Vertical Stirrer",
+      "features": [
+        "Helical circular mixing provides fast and uniform stirring.",
+        "Suitable for virgin, regrind and masterbatch mixtures.",
+        "Fully stainless steel design is rust-free and easy to clean.",
+        "Power control device ensures safe operation."
+      ],
+      "specifications": [
+        [
+          "Models",
+          "PQ-500kg to PQ-5000kg"
+        ],
+        [
+          "Power",
+          "3 to 7.5 kW"
+        ],
+        [
+          "Capacity",
+          "500 to 5000 kg"
+        ],
+        [
+          "Power supply",
+          "3-phase 380 V, 50 Hz"
+        ],
+        [
+          "Dimensions",
+          "120 × 120 × 234 cm to 244 × 244 × 400 cm"
+        ],
+        [
+          "Speed",
+          "12 to 36 r/min"
+        ],
+        [
+          "Heater power",
+          "0.34 to 3 kW"
+        ],
+        [
+          "Fan power",
+          "0.34 to 3 kW"
+        ],
+        [
+          "Net weight",
+          "490 to 1550 kg"
+        ]
+      ]
+    }
+  ]
+}
