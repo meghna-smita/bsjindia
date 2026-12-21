@@ -109,7 +109,7 @@
       "name": "Oil-Type Mold Temperature Controller",
       "category": "temperature",
       "categoryName": "Mold Temperature Controller",
-      "image": "./assets/images/55.jpg",
+      "image": "./assets/images/63.jpg",
       "imageAlt": "Oil-Type Mold Temperature Controller",
       "features": [
         "Uses oil as the heat transfer medium for indirect heat exchange.",
@@ -269,7 +269,7 @@
       "name": "Standard Hopper Dryer",
       "category": "dryer",
       "categoryName": "Plastic Material Dryer",
-      "image": "./assets/images/45.jpg",
+      "image": "./assets/images/72.jpg",
       "imageAlt": "Standard Hopper Dryer",
       "features": [
         "Improved generation design considers environmental factors.",

@@ -1,24 +1,32 @@
-Asset files	PDF page	Image description
-1.jpg, 2.jpg	2	S5-B dual-section dual-arm manipulator
-3.jpg–8.jpg	42	Engineering/application case photos
-9.jpg, 10.jpg, 13.jpg, 14.jpg	43	Engineering/application case photos
-11.jpg, 12.jpg	—	Not found in the PDF
-15.jpg–26.jpg	41	Application-case photo grid
-27.jpg	4	S5-A manipulator
-28.jpg, 31.jpg, 32.jpg	10	Swing-arm robot
-29.jpg, 30.jpg	6	Bumper/conveyor application images
-33.jpg, 34.jpg	8	Bull-head manipulator
-35.jpg–42.jpg	36	Y800 mold-monitoring system and accessories
-43.jpg	38	R6-1014/U6-1014 six-axis robot
-44.jpg	39	R6-2017 six-axis robot
-45.jpg, 58.jpg	22	Standard hopper dryer
-46.jpg	23	Stainless-steel hopper dryer
-47.jpg, 48.jpg, 56.jpg, 57.jpg, 62.jpg	27	NPM low-speed granulator series
-49.jpg	11	Swing-arm robot controller
-50.jpg–53.jpg	10	Swing-arm robot/controller images
-54.jpg, 55.jpg, 63.jpg, 64.jpg	14	Mold-temperature-controller images
-59.jpg	18	Honeycomb rotor dehumidifier
-60.jpg, 61.jpg, 66.jpg	28	Application/installation diagrams
-65.jpg	25	Water/air industrial chiller
-67.jpg, 68.jpg	23	Stainless hopper-dryer views
-69.jpg–73.jpg	24	NAL suction-machine series
+Source PDF: DOCprjt.pdf (26 pages)
+
+Asset file	PDF page	Image description
+1.jpg, 2.jpg	—	Not found in DOCprjt.pdf
+3.jpg–26.jpg	—	Not found in DOCprjt.pdf
+27.jpg	—	Not found in DOCprjt.pdf
+28.jpg, 31.jpg, 32.jpg	—	Not found in DOCprjt.pdf
+29.jpg, 30.jpg	—	Not found in DOCprjt.pdf
+33.jpg, 34.jpg	—	Not found in DOCprjt.pdf
+35.jpg–42.jpg	25	Y800 mold-monitoring system and accessories
+43.jpg, 44.jpg	—	Not found in DOCprjt.pdf
+45.jpg, 72.jpg	11	Standard hopper dryer
+46.jpg, 67.jpg, 68.jpg	12	Stainless-steel hopper dryer
+47.jpg, 48.jpg, 56.jpg, 57.jpg, 62.jpg	17	NPM low-speed granulator series
+49.jpg–52.jpg	—	Not found in DOCprjt.pdf
+53.jpg	2	HRTC hot-runner temperature controller
+54.jpg, 55.jpg, 58.jpg, 64.jpg	3	Water-type mold-temperature-controller images
+59.jpg	7	ND series honeycomb rotor dehumidifier
+60.jpg, 61.jpg, 66.jpg	18	Application/installation diagrams
+63.jpg	5	Oil-type mold-temperature controller
+65.jpg	15	Water/air industrial chiller
+69.jpg, 70.jpg	13	NAL suction-machine series
+71.jpg	14	NAL suction-machine series
+73.jpg	9	NSD series honeycomb rotor dehumidifier
+nsd-series-honeycomb-rotor-dehumidifier.jpg	9	NSD series honeycomb rotor dehumidifier
+medium-speed-pulverizer.jpg	19	Medium-speed pulverizer
+strong-fast-granulators.jpg	20	Strong and fast granulators
+color-volume-masterbatch-measuring-machine.jpg	22	Color volume master-batch measuring machine
+vibrating-screener.jpg	23	Vibrating screener
+horizontal-color-mixer.jpg	23	Horizontal color mixer
+vertical-color-mixer.jpg	24	Vertical color mixer
+vertical-stirrer.jpg	24	Vertical stirrer
