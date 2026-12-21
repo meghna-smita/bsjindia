@@ -25,7 +25,7 @@ const SITE_CONFIG = {
   },
 
   logo: {
-    image: "/assets/images/bsj_automation_technology_logo.png",
+    image: "./assets/images/bsj_automation_technology_logo.png",
     alt: "BSJ Automation Technology logo"
   },
 
