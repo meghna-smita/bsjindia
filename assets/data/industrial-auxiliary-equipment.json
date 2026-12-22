@@ -412,27 +412,90 @@
       ]
     },
     {
-      "id": "chiller",
-      "name": "Industrial Chiller Series",
+      "id": "water-chiller",
+      "name": "Water Industrial Chiller Series",
       "category": "chiller",
       "categoryName": "Industrial Chiller",
-      "image": "./assets/images/Water/Air industrial chiller series.jpg",
-      "imageAlt": "Industrial Chiller Series",
+      "image": "./assets/images/Water/water industial chiller series.jpg",
+      "imageAlt": "Water Industrial Chiller Series",
       "features": [
         "High-quality imported compressor with built-in safety protection.",
         "Stainless steel water-tank evaporator with automatic replenishment.",
-        "High-efficiency threaded copper-tube condenser.",
+        "High-efficiency shell-and-tube water-cooled condenser.",
         "Precision electronic temperature control from 5°C to 25°C.",
-        "Optional imported high-efficiency water pump."
+        "Imported high-efficiency water pump for easy installation and operation.",
+        "Microcomputer control displays operating status and fault locations."
       ],
       "specifications": [
         [
-          "Water chiller models",
+          "Models",
           "3HP to 60HP"
         ],
         [
-          "Air chiller models",
+          "Power source",
+          "380V / 50Hz"
+        ],
+        [
+          "Refrigerant",
+          "R407C"
+        ],
+        [
+          "Compressor power",
+          "2.25 to 45 kW"
+        ],
+        [
+          "Refrigeration capacity",
+          "8.4 to 180 kW"
+        ],
+        [
+          "Water tank capacity",
+          "60 to 650 L"
+        ],
+        [
+          "Water pump power",
+          "0.37 to 5.5 kW"
+        ],
+        [
+          "Water pump head",
+          "16 to 22 m"
+        ],
+        [
+          "Water flow rate",
+          "100 to 1100 L/min"
+        ],
+        [
+          "Dimensions",
+          "87 × 55 × 100 cm to 260 × 105 × 170 cm"
+        ],
+        [
+          "Weight",
+          "130 to 1100 kg"
+        ]
+      ]
+    },
+    {
+      "id": "air-chiller",
+      "name": "Air Industrial Chiller Series",
+      "category": "chiller",
+      "categoryName": "Industrial Chiller",
+      "image": "./assets/images/Water/Air industrial chiller series.jpg",
+      "imageAlt": "Air Industrial Chiller Series",
+      "features": [
+        "High-quality imported compressor with built-in safety protection.",
+        "Air-cooled condenser with high-efficiency fans for outdoor operation.",
+        "Precision electronic temperature control from 5°C to 25°C.",
+        "Water-tank evaporator with automatic replenishment.",
+        "Imported high-efficiency water pump for easy installation and operation.",
+        "Microcomputer control displays operating status and fault locations."
+      ],
+      "specifications": [
+        [
+          "Models",
           "1HP to 60HP"
+        ],
+        [
+          "Power source",
+          "220V / 50Hz to 380V / 50Hz"
         ],
         [
           "Refrigerant",
@@ -447,20 +510,36 @@
           "2.75 to 180 kW"
         ],
         [
-          "Water pump power",
-          "0.37 to 5.5 kW"
+          "Air volume",
+          "2.35 to 62 m³/h"
+        ],
+        [
+          "Fan power",
+          "0.15 to 0.98 kW"
         ],
         [
           "Water tank capacity",
-          "60 to 650 L"
+          "40 to 600 L"
+        ],
+        [
+          "Water pump power",
+          "0.25 to 5.5 kW"
+        ],
+        [
+          "Water pump head",
+          "16 to 22 m"
+        ],
+        [
+          "Water flow rate",
+          "60 to 1100 L/min"
         ],
         [
           "Dimensions",
-          "87 × 55 × 100 cm to 260 × 105 × 170 cm"
+          "64 × 52 × 81 cm to 260 × 185 × 210 cm"
         ],
         [
           "Weight",
-          "130 to 1100 kg"
+          "65 to 1800 kg"
         ]
       ]
     },
