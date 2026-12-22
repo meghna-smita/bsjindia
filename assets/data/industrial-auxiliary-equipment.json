@@ -269,7 +269,7 @@
       "name": "Standard Hopper Dryer",
       "category": "dryer",
       "categoryName": "Plastic Material Dryer",
-      "image": "./assets/images/72.jpg",
+      "image": "./assets/images/standard hopper dryer.jpg",
       "imageAlt": "Standard Hopper Dryer",
       "features": [
         "Improved generation design considers environmental factors.",
@@ -315,7 +315,7 @@
       "name": "Stainless Steel Hopper Dryer",
       "category": "dryer",
       "categoryName": "Plastic Material Dryer",
-      "image": "./assets/images/46.jpg",
+      "image": "./assets/images/stainless steel hopper dryer.jpg",
       "imageAlt": "Stainless Steel Hopper Dryer",
       "features": [
         "All parts contacting raw material are made of stainless steel.",
@@ -366,7 +366,7 @@
       "name": "NAL Suction Machine Series",
       "category": "loader",
       "categoryName": "Automatic Material Loader",
-      "image": "./assets/images/69.jpg",
+      "image": "./assets/images/nal suction machine series_NAL.jpg",
       "imageAlt": "NAL Suction Machine Series",
       "features": [
         "Compact host and hopper can be placed directly on a dryer.",
@@ -416,7 +416,7 @@
       "name": "Industrial Chiller Series",
       "category": "chiller",
       "categoryName": "Industrial Chiller",
-      "image": "./assets/images/65.jpg",
+      "image": "./assets/images/Water/Air industrial chiller series.jpg",
       "imageAlt": "Industrial Chiller Series",
       "features": [
         "High-quality imported compressor with built-in safety protection.",
@@ -469,7 +469,7 @@
       "name": "NPM Low Speed Granulators",
       "category": "granulator",
       "categoryName": "Plastic Granulator",
-      "image": "./assets/images/47.jpg",
+      "image": "./assets/images/npm low speed granulators.jpg",
       "imageAlt": "NPM Low Speed Granulators",
       "features": [
         "Integrated tooth and claw knife performs coarse and fine crushing.",
@@ -529,7 +529,7 @@
       "name": "Medium Speed Pulverizer",
       "category": "granulator",
       "categoryName": "Plastic Granulator / Pulverizer",
-      "image": "./assets/images/medium-speed-pulverizer.jpg",
+      "image": "./assets/images/medium speed pulverizer.jpg",
       "imageAlt": "Medium Speed Pulverizer",
       "features": [
         "New claw-type tool improves cutting clearance and stability.",
@@ -589,7 +589,7 @@
       "name": "Strong & Fast Granulators",
       "category": "granulator",
       "categoryName": "Plastic Granulator",
-      "image": "./assets/images/strong-fast-granulators.jpg",
+      "image": "./assets/images/strong fast granulators.jpg",
       "imageAlt": "Strong and Fast Granulators",
       "features": [
         "Steel body structure is solid and durable.",
@@ -635,7 +635,7 @@
       "name": "Color Volume Masterbatch Measuring Machine",
       "category": "dosing",
       "categoryName": "Volumetric Doser",
-      "image": "./assets/images/color-volume-masterbatch-measuring-machine.jpg",
+      "image": "./assets/images/color volume master batch measuring machine.jpg",
       "imageAlt": "Color Volume Masterbatch Measuring Machine",
       "features": [
         "All-stainless-steel construction provides long service life.",
@@ -689,7 +689,7 @@
       "name": "Vibrating Screener",
       "category": "mixing",
       "categoryName": "Material Screening Equipment",
-      "image": "./assets/images/vibrating-screener.jpg",
+      "image": "./assets/images/vibrating screener.jpg",
       "imageAlt": "Vibrating Screener",
       "features": [
         "Suitable for grain, powder and liquid filtration.",
@@ -732,7 +732,7 @@
       "name": "Horizontal Color Mixer",
       "category": "mixing",
       "categoryName": "Plastic Material Mixer",
-      "image": "./assets/images/horizontal-color-mixer.jpg",
+      "image": "./assets/images/horizontall color mixer.jpg",
       "imageAlt": "Horizontal Color Mixer",
       "features": [
         "Stainless steel bucket is easy to clean and avoids rust.",
@@ -776,7 +776,7 @@
       "name": "Vertical Color Mixer",
       "category": "mixing",
       "categoryName": "Plastic Material Mixer",
-      "image": "./assets/images/vertical-color-mixer.jpg",
+      "image": "./assets/images/vertical color mixer.jpg",
       "imageAlt": "Vertical Color Mixer",
       "features": [
         "Four-wheel upright design is compact and easy to move.",
@@ -821,7 +821,7 @@
       "name": "Vertical Stirrer",
       "category": "mixing",
       "categoryName": "Plastic Material Mixer",
-      "image": "./assets/images/vertical-stirrer.jpg",
+      "image": "./assets/images/vertical stirrer.jpg",
       "imageAlt": "Vertical Stirrer",
       "features": [
         "Helical circular mixing provides fast and uniform stirring.",
