@@ -8,6 +8,7 @@
       "name": "S5-B Series Unilateral Five-Axis Full-Servo Dual-Section Dual-Arm Manipulator",
       "category": "Injection Moulding Robot / Manipulator",
       "pages": [2, 3],
+      "images": ["assets/images/1.jpg"],
       "features": [
         "All-axis servo motor drive",
         "Multi-point parking and arrangement",
@@ -75,6 +76,7 @@
       "name": "S5-A Series Frame Five-Axis Full-Servo Dual-Section Dual-Arm Manipulator",
       "category": "Injection Moulding Robot / Manipulator",
       "pages": [4, 5],
+      "images": ["assets/images/2.jpg"],
       "features": [
         "All-axis servo motor drive",
         "Multi-point parking and arrangement",
@@ -174,6 +176,7 @@
       "name": "Lightweight Fully Open Bull Head Manipulator",
       "category": "Injection Moulding Robot / Manipulator",
       "pages": [6],
+      "images": ["assets/images/31.jpg"],
       "recommended_imm_tonnage": "300T–450T",
       "applications": [
         "Long-shaped products",
@@ -196,6 +199,7 @@
       "name": "Heavy-Duty Fully Open Bull Head Manipulator",
       "category": "Injection Moulding Robot / Manipulator",
       "pages": [7, 8, 9],
+      "images": ["assets/images/34.jpg", "assets/images/32.jpg"],
       "recommended_imm_tonnage": "450T–2000T (page heading)",
       "features": [
         "All-axis servo motor drive",
@@ -314,6 +318,7 @@
       "name": "Swing-Arm Robot",
       "category": "Injection Moulding Robot",
       "pages": [10, 11],
+      "images": ["assets/images/43.jpg"],
       "imm_size": "100T–220T",
       "features": [
         "Take-out of products and sprues",
@@ -358,6 +363,7 @@
       "name": "Side Entry Robot for IML (In-Mold Labeling) Application",
       "category": "Injection Moulding Robot",
       "pages": [12],
+      "images": ["assets/images/34.jpg", "assets/images/35.jpg"],
       "features": [
         "High-speed operation and shorter cycle time",
         "Accurate label placement",
@@ -390,6 +396,7 @@
       "name": "Six-Axis Robot R6-1014 / U6-1014",
       "category": "Industrial Robot",
       "pages": [38],
+      "images": ["assets/images/32.jpg"],
       "features": [
         "Compact design",
         "Flexible joint configuration",
@@ -429,6 +436,7 @@
       "name": "Six-Axis Robot R6-2017 / U6-2017",
       "category": "Industrial Robot",
       "pages": [39],
+      "images": ["assets/images/33.jpg"],
       "features": [
         "Medium-load six-axis industrial robot",
         "Designed for complex applications",
@@ -468,6 +476,7 @@
       "name": "Welding Robot U6-0616W",
       "category": "Industrial Welding Robot",
       "pages": [40],
+      "images": ["assets/images/28.jpg", "assets/images/2.jpg"],
       "features": [
         "Gear-drive mechanism",
         "High moment-of-inertia motion characteristics",
@@ -508,6 +517,7 @@
       "name": "Welding Robot U6-0618W",
       "category": "Industrial Welding Robot",
       "pages": [40],
+      "images": ["assets/images/28.jpg", "assets/images/4.jpg"],
       "features": [
         "Gear-drive mechanism",
         "Built-in arm cable and J1 shaft-body cable",

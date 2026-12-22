@@ -96,8 +96,7 @@ function renderHeader() {
                     <a href="hot-runner.html" class="block py-3 text-sm text-slate-600">Hot Runner Systems</a>
                     <a href="auxiliary-equipment.html" class="block py-3 text-sm text-slate-600">Auxiliary Equipment</a>
                     <a href="robot-systems.html" class="block py-3 text-sm text-slate-600">Robot Systems</a>
-                    <a href="oil-type-mold-temperature-controller.html" class="block py-3 text-sm text-slate-600">Oil-Type Controllers</a>
-                    <a href="water-type-mold-temperature-controller.html" class="block py-3 text-sm text-slate-600">Water-Type Controllers</a>
+     
                   </div>
                 </details>
               `;
