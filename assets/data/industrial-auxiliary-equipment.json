@@ -109,7 +109,7 @@
       "name": "Oil-Type Mold Temperature Controller",
       "category": "temperature",
       "categoryName": "Mold Temperature Controller",
-      "image": "./assets/images/63.jpg",
+      "image": "./assets/images/59.jpg",
       "imageAlt": "Oil-Type Mold Temperature Controller",
       "features": [
         "Uses oil as the heat transfer medium for indirect heat exchange.",
@@ -168,7 +168,7 @@
       "name": "ND Series Honeycomb Rotor Dehumidifier",
       "category": "dehumidifier",
       "categoryName": "Plastic Material Dehumidifier",
-      "image": "./assets/images/59.jpg",
+      "image": "./assets/images/ND Series Honeycomb Rotor Dehumidifier.jpg",
       "imageAlt": "ND Series Honeycomb Rotor Dehumidifier",
       "features": [
         "PID temperature control precisely regulates regeneration temperature.",
