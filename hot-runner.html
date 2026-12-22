@@ -17,7 +17,60 @@
   <script src="assets/js/config.js"></script>
   <script src="assets/js/components.js" defer></script>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/hot-runner.js" defer></script>
   <link rel="stylesheet" href="assets/css/mobile.css">
+
+  <style>
+    @keyframes heroGlow {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: .55; }
+      50% { transform: translate3d(28px, -18px, 0) scale(1.08); opacity: .85; }
+    }
+
+    @keyframes productCardEnter {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-glow {
+      animation: heroGlow 7s ease-in-out infinite;
+    }
+
+    .hero-category-card {
+      transition: transform 280ms ease, background-color 280ms ease, box-shadow 280ms ease;
+    }
+
+    .hero-category-card:hover,
+    .hero-category-card:focus-visible {
+      transform: translateY(-6px);
+      background-color: rgba(255, 255, 255, .16);
+      box-shadow: 0 18px 45px rgba(2, 8, 23, .25);
+    }
+
+    .hero-category-card img {
+      transition: transform 350ms ease;
+    }
+
+    .hero-category-card:hover img,
+    .hero-category-card:focus-visible img {
+      transform: scale(1.08);
+    }
+
+    .product-card-enter {
+      animation: productCardEnter 520ms ease both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-glow,
+      .product-card-enter {
+        animation: none;
+      }
+
+      .hero-category-card,
+      .hero-category-card img {
+        transition: none;
+      }
+    }
+  </style>
 </head>
 
 <body class="bg-white text-slate-800">
@@ -29,6 +82,7 @@
 
     <!-- HERO SECTION -->
     <section class="relative overflow-hidden bg-blue-950 text-white">
+      <div class="hero-glow absolute -right-24 -top-24 h-80 w-80 rounded-full bg-blue-500/20 blur-3xl" aria-hidden="true"></div>
       <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:py-28">
 
         <div class="max-w-3xl">
@@ -61,10 +115,53 @@
             </a>
 
           </div>
+
+          <div class="mt-10 max-w-4xl" data-reveal>
+            <label for="product-category" class="mb-3 block text-sm font-bold uppercase tracking-wider text-blue-100">
+              Browse by Product Category
+            </label>
+
+            
+
+            
+          </div>
         </div>
       </div>
     </section>
+<div class="mt-5 grid gap-4 sm:grid-cols-3">
+              <button type="button" data-category-card="automotive"
+                class="hero-category-card rounded-xl border border-black/20 bg-white/10 p-4 text-left text-black">
+                <span class="block h-28 overflow-hidden rounded-lg bg-white/10">
+                  <img src="assets/images/hot-runner-fender.png" alt="Automotive hot runner component"
+                    loading="lazy" class="h-full w-full object-contain p-2">
+                </span>
+                <span class="mt-3 flex items-center justify-between font-bold">
+                  Automotive <span aria-hidden="true">→</span>
+                </span>
+              </button>
 
+              <button type="button" data-category-card="consumer-electronics"
+                class="hero-category-card rounded-xl border border-black/20 bg-white/10 p-4 text-left text-black">
+                <span class="block h-28 overflow-hidden rounded-lg bg-white/10">
+                  <img src="assets/images/hot-runner-electronic-cigarette.png" alt="Consumer electronics hot runner component"
+                    loading="lazy" class="h-full w-full object-contain p-2">
+                </span>
+                <span class="mt-3 flex items-center justify-between font-bold">
+                  Consumer Electronics <span aria-hidden="true">→</span>
+                </span>
+              </button>
+
+              <button type="button" data-category-card="home-appliances"
+                class="hero-category-card rounded-xl border border-black/20 bg-white/10 p-4 text-left text-black">
+                <span class="block h-28 overflow-hidden rounded-lg bg-white/10">
+                  <img src="assets/images/hot-runner-tv-front-frame.png" alt="Home appliance hot runner component"
+                    loading="lazy" class="h-full w-full object-contain p-2">
+                </span>
+                <span class="mt-3 flex items-center justify-between font-bold">
+                  Home Appliances <span aria-hidden="true">→</span>
+                </span>
+              </button>
+            </div>
 
     <!-- INTRODUCTION -->
     <section class="bg-slate-50 py-16 lg:py-20">
@@ -82,7 +179,7 @@
             </h2>
 
             <p class="mt-6 leading-8 text-slate-600">
-              Explore eight injection-molded product applications
+              Explore thirteen injection-molded product applications
               with their corresponding hot runner system details.
               Each application is presented with the supplied
               technical specifications for easy reference.
@@ -92,14 +189,14 @@
           <div class="grid grid-cols-2 gap-4">
 
             <div class="rounded-xl border border-slate-200 bg-white p-6">
-              <p class="text-3xl font-bold text-blue-950">08</p>
+              <p class="text-3xl font-bold text-blue-950">13</p>
               <p class="mt-2 text-sm font-medium text-slate-500">
                 Product Applications
               </p>
             </div>
 
             <div class="rounded-xl border border-slate-200 bg-white p-6">
-              <p class="text-3xl font-bold text-blue-950">02</p>
+              <p class="text-3xl font-bold text-blue-950">03</p>
               <p class="mt-2 text-sm font-medium text-slate-500">
                 Gate System Types
               </p>
@@ -119,7 +216,13 @@
         </div>
       </div>
     </section>
-
+<select id="product-category"
+              class="w-full rounded-lg border border-black/30 bg-white px-5 py-4 text-sm font-bold text-blue-950 outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/20 sm:max-w-md text-center">
+              <option value="all">All Products</option>
+              <option value="automotive">Automotive</option>
+              <option value="consumer-electronics">Consumer Electronics</option>
+              <option value="home-appliances">Home Appliances</option>
+            </select>
 
     <!-- PRODUCT APPLICATIONS -->
     <section id="applications" class="py-16 lg:py-24">
@@ -139,136 +242,143 @@
           </p>
         </div>
 
-        <div class="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
+        <p id="product-status" class="mb-6 text-sm font-bold text-slate-500">
+          Loading product details...
+        </p>
+
+        <div id="product-grid" hidden class="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
 
 
-          <!-- 01 DASHBOARD -->
+          <!-- 01 FENDER -->
           <article data-reveal class="overflow-hidden rounded-xl border border-slate-200 bg-white transition duration-300 hover:-translate-y-1 hover:shadow-xl">
 
             <div class="relative h-52 overflow-hidden bg-slate-100">
               <img
-                src="https://www.madeinnoble.com/upload/about/1692335453501426.jpg"
-                alt="Illustrative automotive injection-molded dashboard component"
+                src="assets/images/hot-runner-fender.jpg"
+                alt="Automotive fender hot runner application"
                 loading="lazy"
                 class="h-full w-full object-contain p-3"
                 onerror="this.style.display='none'">
 
               <span class="absolute left-4 top-4 rounded bg-blue-950 px-3 py-2 text-xs font-bold uppercase tracking-wider text-white">
-                Dashboard
+                Automotive
               </span>
 
               <span class="absolute bottom-3 right-4 text-5xl font-black text-blue-950/10">01</span>
             </div>
 
             <div class="p-7">
-              <h3 class="text-2xl font-bold text-slate-950">Dashboard</h3>
+              <h3 class="text-2xl font-bold text-slate-950">Fender</h3>
               <p class="mt-2 text-sm text-slate-500">Product Technical Specifications</p>
 
               <div class="mt-6 divide-y divide-slate-100 text-sm">
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PP + EPDM + TD20</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>1237 × 367 × 46mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Air</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>4</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ø6.5</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>3mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 × 1</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PP + EPDM - T20</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>675 Ã— 568 Ã— 472mm</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Pneumatic</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>10</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>âˆ…3.5</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>1.5mm</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 Ã— 2</strong></div>
               </div>
 
-              <a href="contact.html?product=Dashboard"
+              <a href="contact.html?product=Fender"
                 class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-                Enquire About Dashboard <span>↗</span>
+                Enquire About Fender <span>â†—</span>
               </a>
             </div>
           </article>
 
 
-          <!-- 02 GRILL BAFFLE -->
+          <!-- 02 GRILLE -->
           <article data-reveal class="overflow-hidden rounded-xl border border-slate-200 bg-white transition duration-300 hover:-translate-y-1 hover:shadow-xl">
 
             <div class="relative h-52 overflow-hidden bg-slate-100">
               <img
-                src="https://images.carid.com/replace/items/ho1218116.jpg"
-                alt="Illustrative automotive plastic grill baffle component"
+                src="assets/images/hot-runner-grille.jpg"
+                alt="Automotive grille hot runner application"
                 loading="lazy"
                 class="h-full w-full object-contain p-3"
                 onerror="this.style.display='none'">
 
               <span class="absolute left-4 top-4 rounded bg-blue-950 px-3 py-2 text-xs font-bold uppercase tracking-wider text-white">
-                Grill Baffle
+                Automotive
               </span>
 
               <span class="absolute bottom-3 right-4 text-5xl font-black text-blue-950/10">02</span>
             </div>
 
             <div class="p-7">
-              <h3 class="text-2xl font-bold text-slate-950">Grill Baffle</h3>
+              <h3 class="text-2xl font-bold text-slate-950">Grille</h3>
               <p class="mt-2 text-sm text-slate-500">Product Technical Specifications</p>
 
               <div class="mt-6 divide-y divide-slate-100 text-sm">
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PC</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>294 × 61 × 36mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Hydraulic</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>8</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ø3.5</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>1055 Ã— 328 Ã— 107mm</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Oil Hydraulic</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>15</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ã˜3.5</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>2.5mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 × 1</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 Ã— 1</strong></div>
               </div>
 
-              <a href="contact.html?product=Grill%20Baffle"
+              <a href="contact.html?product=Grille"
                 class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-                Enquire About Grill Baffle <span>↗</span>
+                Enquire About Grille <span>â†—</span>
               </a>
             </div>
           </article>
 
 
-          <!-- 03 GRILLS -->
+          <!-- 03 RADIATOR END TANK -->
           <article data-reveal class="overflow-hidden rounded-xl border border-slate-200 bg-white transition duration-300 hover:-translate-y-1 hover:shadow-xl">
 
             <div class="relative h-52 overflow-hidden bg-slate-100">
               <img
-                src="https://injection-lab.com/wp/wp-content/uploads/2022/03/Grill-radiator02-main03.jpg"
-                alt="Illustrative automotive radiator grille"
+                src="assets/images/hot-runner-radiator-end-tank.jpg"
+                alt="Automotive radiator end tank hot runner application"
                 loading="lazy"
                 class="h-full w-full object-contain p-3"
                 onerror="this.style.display='none'">
 
               <span class="absolute left-4 top-4 rounded bg-blue-950 px-3 py-2 text-xs font-bold uppercase tracking-wider text-white">
-                Grills
+                Automotive
               </span>
 
               <span class="absolute bottom-3 right-4 text-5xl font-black text-blue-950/10">03</span>
             </div>
 
             <div class="p-7">
-              <h3 class="text-2xl font-bold text-slate-950">Grills</h3>
+              <h3 class="text-2xl font-bold text-slate-950">Radiator End Tank</h3>
               <p class="mt-2 text-sm text-slate-500">Product Technical Specifications</p>
 
               <div class="mt-6 divide-y divide-slate-100 text-sm">
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>ABS</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>1550 × 328 × 107mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Hydraulic</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>15</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ø3.5</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PA66 + 30%GF</strong></div>
+                <div class="py-3">
+                  <span class="text-slate-500">Product Size</span>
+                  <strong class="mt-2 block text-slate-900">783 Ã— 116 Ã— 77mm<br>589 Ã— 232 Ã— 107mm</strong>
+                </div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Oil Hydraulic</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>2</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>âˆ…5</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>2.5mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 × 1</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 Ã— 1</strong></div>
               </div>
 
-              <a href="contact.html?product=Grills"
+              <a href="contact.html?product=Radiator%20End%20Tank"
                 class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-                Enquire About Grills <span>↗</span>
+                Enquire About Radiator End Tank <span>â†—</span>
               </a>
             </div>
           </article>
 
 
-          <!-- 04 RADIATOR END TANK -->
+          <!-- 04 MOTOR ROTOR -->
           <article data-reveal class="overflow-hidden rounded-xl border border-slate-200 bg-white transition duration-300 hover:-translate-y-1 hover:shadow-xl">
 
             <div class="relative h-52 overflow-hidden bg-slate-100">
               <img
-                src="https://sheradiatortank.com/wnsupload/03-product/02-radiator-tank/Radiator-tank-for-Toyota-Corona-ST191-5PL001.jpg"
-                alt="Illustrative plastic automotive radiator end tank"
+                src="assets/images/hot-runner-motor-rotor.jpg"
+                alt="Motor rotor hot runner application"
                 loading="lazy"
                 class="h-full w-full object-contain p-3"
                 onerror="this.style.display='none'">
@@ -281,25 +391,22 @@
             </div>
 
             <div class="p-7">
-              <h3 class="text-2xl font-bold text-slate-950">Radiator End Tank</h3>
+              <h3 class="text-2xl font-bold text-slate-950">Motor Rotor</h3>
               <p class="mt-2 text-sm text-slate-500">Product Technical Specifications</p>
 
               <div class="mt-6 divide-y divide-slate-100 text-sm">
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PA66 + 30%GF</strong></div>
-                <div class="py-3">
-                  <span class="text-slate-500">Product Size</span>
-                  <strong class="mt-2 block text-slate-900">783 × 116 × 77mm<br>589 × 232 × 107mm</strong>
-                </div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Hydraulic</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>2</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ø5</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>2.5mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 × 2</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PPS + GF40</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>39.2 Ã— 38.8 Ã— 34.7mm</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Pneumatic</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>40</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>âˆ…1.5</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>1.2mm</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 Ã— 4</strong></div>
               </div>
 
-              <a href="contact.html?product=Radiator%20End%20Tank"
+              <a href="contact.html?product=Motor%20Rotor"
                 class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-                Enquire About Radiator End Tank <span>↗</span>
+                Enquire About Motor Rotor <span>â†—</span>
               </a>
             </div>
           </article>
@@ -329,17 +436,17 @@
 
               <div class="mt-6 divide-y divide-slate-100 text-sm">
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PPS + GF40</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>39.2 × 38.8 × 34.7mm</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>39.2 Ã— 38.8 Ã— 34.7mm</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Air</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>8</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ø1.2</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ã˜1.2</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>1.2mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 × 4</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 Ã— 4</strong></div>
               </div>
 
               <a href="contact.html?product=Motor%20Rotor"
                 class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-                Enquire About Motor Rotor <span>↗</span>
+                Enquire About Motor Rotor <span>â†—</span>
               </a>
             </div>
           </article>
@@ -369,17 +476,17 @@
 
               <div class="mt-6 divide-y divide-slate-100 text-sm">
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PA66 + GF30</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>48.7 × 39.7 × 31.2mm</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>48.7 Ã— 39.7 Ã— 31.2mm</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Air</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>8</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ø1.2</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ã˜1.2</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>1.2mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 × 8</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 Ã— 8</strong></div>
               </div>
 
               <a href="contact.html?product=Motor%20Brush%20Rack"
                 class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-                Enquire About Motor Brush Rack <span>↗</span>
+                Enquire About Motor Brush Rack <span>â†—</span>
               </a>
             </div>
           </article>
@@ -409,17 +516,17 @@
 
               <div class="mt-6 divide-y divide-slate-100 text-sm">
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>POM0</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>111 × 63 × 55mm</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Product Size</span><strong>111 Ã— 63 Ã— 55mm</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Valve Gate System</span><strong>Air</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Number of Nozzles</span><strong>12</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ø2.0</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>Ã˜2.0</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>2.5mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 × 4</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 Ã— 4</strong></div>
               </div>
 
               <a href="contact.html?product=Filter%20Housing"
                 class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-                Enquire About Filter Housing <span>↗</span>
+                Enquire About Filter Housing <span>â†—</span>
               </a>
             </div>
           </article>
@@ -451,14 +558,14 @@
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Material</span><strong>PP + EPDM - T20</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">System</span><strong>Pneumatic</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Nozzle Quantity</span><strong>10</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>∅3.5</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Gate Size</span><strong>âˆ…3.5</strong></div>
                 <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Wall Thickness</span><strong>1.5mm</strong></div>
-                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 × 2</strong></div>
+                <div class="flex justify-between gap-3 py-3"><span class="text-slate-500">Cavity</span><strong>1 Ã— 2</strong></div>
               </div>
 
               <a href="contact.html?product=Fender"
                 class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-                Enquire About Fender <span>↗</span>
+                Enquire About Fender <span>â†—</span>
               </a>
             </div>
           </article>
@@ -563,7 +670,7 @@
 
         <a href="contact.html?product=Hot%20Runner%20Systems"
           class="mt-9 inline-flex items-center gap-3 rounded bg-amber-400 px-8 py-4 font-bold text-blue-950 transition hover:bg-amber-300">
-          Request a Quote <span>↗</span>
+          Request a Quote <span>â†—</span>
         </a>
 
       </div>
@@ -573,6 +680,7 @@
 
   <!-- SHARED FOOTER -->
   <div id="site-footer"></div>
+
 
 </body>
 </html>
