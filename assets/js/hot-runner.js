@@ -21,22 +21,23 @@ document.addEventListener("DOMContentLoaded", () => {
     const enquiryUrl = `contact.html?product=${encodeURIComponent(product.name)}`;
 
     return `
-      <article class="product-card-enter overflow-hidden rounded-xl border border-slate-200 bg-white transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+      <article class="product-card-enter group overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl"
         style="animation-delay:${index * 70}ms">
-        <div class="relative h-52 overflow-hidden bg-slate-100">
+        <div class="relative h-56 overflow-hidden border-b border-slate-100 bg-slate-50">
+          <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(30,64,175,.10),transparent_62%)]"></div>
           <img src="${escapeHtml(product.image)}" alt="${name} hot runner application"
-            loading="lazy" class="h-full w-full object-contain p-3">
+            loading="lazy" class="relative h-full w-full object-contain p-5 transition duration-500 group-hover:scale-105">
           <span class="absolute left-4 top-4 rounded bg-blue-950 px-3 py-2 text-xs font-bold uppercase tracking-wider text-white">
             ${category}
           </span>
-          <span class="absolute bottom-3 right-4 text-5xl font-black text-blue-950/10">
+          <span class="absolute bottom-2 right-4 text-5xl font-black text-blue-950/[0.07]">
             ${String(index + 1).padStart(2, "0")}
           </span>
         </div>
-        <div class="p-7">
-          <h3 class="text-2xl font-bold text-slate-950">${name}</h3>
-          <p class="mt-2 text-sm text-slate-500">Product Technical Specifications</p>
-          <div class="mt-6 divide-y divide-slate-100 text-sm">
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-slate-950">${name}</h3>
+          <p class="mt-2 text-xs font-bold uppercase tracking-wider text-slate-400">Technical Specifications</p>
+          <div class="mt-5 divide-y divide-slate-100 text-sm">
             ${renderSpecification("Material", product.material)}
             ${product.size ? renderSpecification("Product Size", product.size) : ""}
             ${renderSpecification("Valve Gate System", product.system)}
@@ -46,8 +47,8 @@ document.addEventListener("DOMContentLoaded", () => {
             ${renderSpecification("Cavity", product.cavityNumber)}
           </div>
           <a href="${enquiryUrl}"
-            class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-bold text-blue-800 hover:text-amber-600">
-            Enquire About ${name} <span>↗</span>
+            class="mt-6 flex items-center justify-between rounded-md bg-blue-950 px-4 py-3 text-sm font-bold text-white transition hover:bg-blue-800">
+            Enquire About ${name} <span aria-hidden="true">↗</span>
           </a>
         </div>
       </article>

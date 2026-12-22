@@ -11,6 +11,9 @@
   <meta name="description" content="Explore BSJ Automation Technology's industrial auxiliary equipment, including mold temperature controllers, dehumidifiers, dryers, chillers, granulators and mixers.">
 
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,67 +69,7 @@
 
 <body class="bg-white text-slate-800">
 
-  <!-- HEADER -->
-  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
-
-    <div class="max-w-7xl mx-auto px-6 lg:px-8">
-
-      <div class="h-20 flex items-center justify-between">
-
-        <a href="#" class="flex items-center gap-3">
-
-          <img
-            src="./assets/images/bsj_automation_technology_logo.png"
-            alt="BSJ Automation Technology"
-            class="h-12 w-auto object-contain"
-          >
-
-        </a>
-
-        <nav class="hidden lg:flex items-center gap-8 text-sm font-bold text-brand-navy">
-
-          <a href="#" class="hover:text-brand-blue">Home</a>
-          <a href="#products" class="hover:text-brand-blue">Products</a>
-          <a href="#industries" class="hover:text-brand-blue">Industries</a>
-          <a href="#contact" class="hover:text-brand-blue">Contact</a>
-
-        </nav>
-
-        <a
-          href="#contact"
-          class="hidden lg:inline-flex bg-brand-navy text-white px-6 py-3 rounded-lg text-sm font-bold hover:bg-brand-blue transition">
-          Enquire Now
-        </a>
-
-        <button
-          id="menuButton"
-          class="lg:hidden text-brand-navy text-3xl"
-          aria-label="Toggle navigation">
-          ☰
-        </button>
-
-      </div>
-
-      <nav id="mobileMenu" class="mobile-menu lg:hidden pb-5">
-
-        <div class="flex flex-col gap-4 text-sm font-bold text-brand-navy">
-
-          <a href="#" class="py-2">Home</a>
-          <a href="#products" class="py-2">Products</a>
-          <a href="#industries" class="py-2">Industries</a>
-          <a href="#contact" class="py-2">Contact</a>
-
-          <a href="#contact" class="bg-brand-navy text-white px-5 py-3 rounded-lg text-center">
-            Enquire Now
-          </a>
-
-        </div>
-
-      </nav>
-
-    </div>
-
-  </header>
+  <div id="site-header"></div>
 
 
   <!-- HERO -->

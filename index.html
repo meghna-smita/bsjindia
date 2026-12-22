@@ -14,167 +14,207 @@
   <script src="assets/js/main.js" defer></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <link rel="stylesheet" href="assets/css/mobile.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { letter-spacing: -0.01em; }
+    ::selection { background: #bfdbfe; color: #0f172a; }
+    section[id], [id="applications"] { scroll-margin-top: 96px; }
+  </style>
 </head>
 
 <body class="overflow-x-hidden bg-white font-sans text-slate-800">
   <div id="site-header"></div>
 
   <main>
-    <section class="relative flex min-h-[680px] items-center bg-slate-950 bg-cover bg-center lg:min-h-[760px]"
-      style="background-image: url('/assets/images/4.jpg')">
+    <section id="home-slider" class="relative isolate min-h-[680px] overflow-hidden bg-slate-950 lg:min-h-[760px]" aria-roledescription="carousel" aria-label="Featured BSJ products">
+      <div class="absolute inset-0" aria-hidden="true">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_75%_35%,rgba(59,130,246,.22),transparent_38%),linear-gradient(115deg,#020617_8%,rgba(15,23,42,.96)_48%,rgba(30,64,175,.38)_100%)]"></div>
+        <div class="absolute inset-0 opacity-[0.12]" style="background-image:linear-gradient(rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.16) 1px,transparent 1px);background-size:72px 72px"></div>
+      </div>
 
-      <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-slate-950/30"></div>
-
-      <div class="relative mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:py-28">
-        <div class="max-w-3xl" data-reveal>
-          <p class="mb-7 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[.22em] text-blue-200">
-            <span class="h-px w-10 bg-amber-400"></span>
-            Engineering excellence since 2010
-          </p>
-
-          <h1 class="text-4xl font-bold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">
-            Precision Tooling.
-            <span class="text-blue-300">Smarter Manufacturing.</span>
-          </h1>
-
-          <p class="mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-            Advanced injection mold development and manufacturing for automotive,
-            electronics, smart home and healthcare applications.
-          </p>
-
-          <div class="mt-9 flex flex-wrap gap-4">
-            <a href="products.html"
-              class="inline-flex items-center gap-2 rounded bg-blue-700 px-6 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-blue-600">
-              Explore Products ↗
-            </a>
-            <a href="about.html"
-              class="rounded border border-white/40 px-6 py-4 font-bold text-white transition duration-300 hover:bg-white hover:text-slate-950">
-              Discover BSJ
-            </a>
+      <div class="home-slide absolute inset-0 transition-all duration-700" data-slide="0" aria-hidden="false">
+        <div class="mx-auto grid min-h-[680px] max-w-7xl items-center gap-10 px-4 py-20 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:py-24">
+          <div class="relative z-10 max-w-3xl">
+            <p class="mb-7 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[.22em] text-blue-200">
+              <span class="h-px w-10 bg-amber-400"></span>
+              Precision hot runner technology
+            </p>
+            <h1 class="text-4xl font-bold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">Hot Runner <span class="text-blue-300">Systems</span></h1>
+            <p class="mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">High-performance hot runner solutions engineered for consistent filling, accurate gate control and demanding production environments.</p>
+            <div class="mt-9 flex flex-wrap gap-4">
+              <a href="hot-runner.html" class="inline-flex items-center gap-2 rounded bg-blue-700 px-6 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-blue-600">Explore Hot Runner <span>↗</span></a>
+              <a href="contact.html?product=Hot%20Runner%20Systems" class="rounded border border-white/40 px-6 py-4 font-bold text-white transition duration-300 hover:bg-white hover:text-slate-950">Request a Quote</a>
+            </div>
+          </div>
+          <div class="relative hidden lg:block">
+            <div class="absolute -inset-10 rounded-full bg-blue-500/10 blur-3xl"></div>
+            <img src="assets/images/hot-runner-dashboard.png" alt="Hot runner system" class="relative mx-auto max-h-[430px] w-full object-contain drop-shadow-2xl">
           </div>
         </div>
+      </div>
 
-   
+      <div class="home-slide absolute inset-0 translate-x-full opacity-0 transition-all duration-700" data-slide="1" aria-hidden="true">
+        <div class="mx-auto grid min-h-[680px] max-w-7xl items-center gap-10 px-4 py-20 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:py-24">
+          <div class="relative z-10 max-w-3xl">
+            <p class="mb-7 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[.22em] text-blue-200">
+              <span class="h-px w-10 bg-amber-400"></span>
+              Industrial automation
+            </p>
+            <h2 class="text-4xl font-bold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">Robot <span class="text-blue-300">Systems</span></h2>
+            <p class="mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">Reliable robotic handling and take-out solutions designed to improve repeatability, productivity and manufacturing safety.</p>
+            <div class="mt-9 flex flex-wrap gap-4">
+              <a href="robot-systems.html" class="inline-flex items-center gap-2 rounded bg-blue-700 px-6 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-blue-600">Explore Robot Systems <span>↗</span></a>
+              <a href="contact.html?product=Robot%20Systems" class="rounded border border-white/40 px-6 py-4 font-bold text-white transition duration-300 hover:bg-white hover:text-slate-950">Request a Quote</a>
+            </div>
+          </div>
+          <div class="relative hidden lg:block">
+            <div class="absolute -inset-10 rounded-full bg-blue-500/10 blur-3xl"></div>
+            <img src="assets/images/1.jpg" alt="Industrial robot system" class="relative mx-auto max-h-[480px] w-full object-contain drop-shadow-2xl">
+          </div>
+        </div>
+      </div>
+
+      <div class="home-slide absolute inset-0 translate-x-full opacity-0 transition-all duration-700" data-slide="2" aria-hidden="true">
+        <div class="mx-auto grid min-h-[680px] max-w-7xl items-center gap-10 px-4 py-20 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:py-24">
+          <div class="relative z-10 max-w-3xl">
+            <p class="mb-7 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[.22em] text-blue-200">
+              <span class="h-px w-10 bg-amber-400"></span>
+              Production support equipment
+            </p>
+            <h2 class="text-4xl font-bold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">Auxiliary <span class="text-blue-300">Equipment</span></h2>
+            <p class="mt-7 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">Supporting equipment for temperature control and auxiliary production processes, built for stable and efficient operation.</p>
+            <div class="mt-9 flex flex-wrap gap-4">
+              <a href="auxiliary-equipment.html" class="inline-flex items-center gap-2 rounded bg-blue-700 px-6 py-4 font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-blue-600">Explore Auxiliary Equipment <span>↗</span></a>
+              <a href="contact.html?product=Auxiliary%20Equipment" class="rounded border border-white/40 px-6 py-4 font-bold text-white transition duration-300 hover:bg-white hover:text-slate-950">Request a Quote</a>
+            </div>
+          </div>
+          <div class="relative hidden lg:block">
+            <div class="absolute -inset-10 rounded-full bg-blue-500/10 blur-3xl"></div>
+            <img src="assets/images/54.jpg" alt="Auxiliary production equipment" class="relative mx-auto max-h-[480px] w-full object-contain drop-shadow-2xl">
+          </div>
+        </div>
+      </div>
+
+      <button id="home-slider-prev" type="button" aria-label="Previous featured product" class="absolute left-3 top-1/2 z-20 hidden -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-slate-950/50 p-3 text-white backdrop-blur transition hover:bg-blue-700 sm:flex">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
+      <button id="home-slider-next" type="button" aria-label="Next featured product" class="absolute right-3 top-1/2 z-20 hidden -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-slate-950/50 p-3 text-white backdrop-blur transition hover:bg-blue-700 sm:flex">
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
+
+      <div id="home-slider-dots" class="absolute bottom-7 left-1/2 z-20 flex -translate-x-1/2 items-center gap-3" aria-label="Choose featured product">
+        <button type="button" data-slide-dot="0" aria-label="Show Hot Runner Systems" aria-current="true" class="h-2 w-8 rounded-full bg-amber-400 transition-all"></button>
+        <button type="button" data-slide-dot="1" aria-label="Show Robot Systems" aria-current="false" class="h-2 w-2 rounded-full bg-white/50 transition-all"></button>
+        <button type="button" data-slide-dot="2" aria-label="Show Auxiliary Equipment" aria-current="false" class="h-2 w-2 rounded-full bg-white/50 transition-all"></button>
       </div>
     </section>
 
-<section class="relative overflow-hidden bg-white py-16 sm:py-24">
-
-  <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-6 lg:grid-cols-2 lg:gap-16">
-
-    <!-- LEFT CONTENT -->
+<section class="relative overflow-hidden bg-white py-20 sm:py-28">
+  <div class="absolute left-0 top-0 h-full w-[18%] bg-slate-50/70" aria-hidden="true"></div>
+  <div class="relative mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-6 lg:grid-cols-[1fr_.88fr] lg:gap-20">
     <div data-reveal>
-
-      <p class="text-xs font-bold uppercase tracking-[.2em] text-blue-700">
-        Who We Are
-      </p>
-
-      <h2 class="mt-5 max-w-xl text-3xl font-extrabold leading-tight text-slate-950 sm:text-5xl">
+      <p class="text-xs font-bold uppercase tracking-[.24em] text-blue-700">Who We Are</p>
+      <h2 class="mt-5 max-w-xl text-3xl font-bold leading-tight text-slate-950 sm:text-5xl">
         Engineering quality into every detail.
       </h2>
-
-      <p class="mt-6 max-w-xl text-sm leading-8 text-slate-600 sm:text-base">
-        Established in 2010, B.S.J Tooling Technology Limited focuses on
-        the development and manufacturing of injection molds. Our production
-        base is located in Dongguan, China.
+      <p class="mt-7 max-w-xl text-base leading-8 text-slate-600">
+        Established in 2010, B.S.J Automation Technology Limited develops and manufactures
+        injection molds and production equipment for demanding industrial applications.
       </p>
-
-      <p class="mt-4 max-w-xl text-sm leading-8 text-slate-600 sm:text-base">
-        With a factory area of approximately 10,000 square metres and
-        around 120 full-time employees, BSJ serves customers across
-        automotive, electronics, smart home and healthcare industries.
+      <p class="mt-4 max-w-xl text-base leading-8 text-slate-600">
+        From our Dongguan, China production base, an experienced team supports customers
+        across automotive, electronics, smart home and healthcare industries.
       </p>
-
       <a href="about.html"
-        class="mt-8 inline-flex items-center gap-3 rounded-md bg-blue-950 px-6 py-4 text-sm font-bold text-white hover:bg-blue-800">
-        About Our Company
-        <span>↗</span>
+        class="mt-8 inline-flex items-center gap-3 rounded-md bg-blue-950 px-6 py-4 text-sm font-bold text-white transition hover:-translate-y-1 hover:bg-blue-700">
+        About Our Company <span aria-hidden="true">↗</span>
       </a>
-
     </div>
 
-    <!-- RIGHT LOGO SHOWCASE -->
-    <div class="flex w-full items-center justify-center lg:justify-end">
-
-      <div class="w-full max-w-[620px] rounded-2xl border border-slate-100 bg-white p-3 sm:p-5">
-
-        <img
-          src="./assets/images/BSJ Automation Technology Logo Showcase.png"
-          alt="BSJ Automation Technology Limited"
-          loading="lazy"
-          decoding="async"
-          class="mx-auto block h-auto max-h-[300px] w-full object-contain"
-        >
-
+    <div class="relative" data-reveal>
+      <div class="absolute -inset-5 rounded-[2rem] bg-blue-50" aria-hidden="true"></div>
+      <div class="relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_30px_80px_rgba(15,23,42,.12)]">
+        <img src="./assets/images/bsj.jpeg" alt="BSJ Automation Technology Limited"
+          loading="lazy" decoding="async" class="h-auto max-h-[300px] w-full object-contain">
+        <div class="grid grid-cols-3 border-t border-slate-100 pt-5 text-center">
+          <div class="border-r border-slate-100">
+            <strong class="block text-2xl text-blue-950">2010</strong>
+            <span class="mt-1 block text-xs text-slate-500">Established</span>
+          </div>
+          <div class="border-r border-slate-100">
+            <strong class="block text-2xl text-blue-950">120+</strong>
+            <span class="mt-1 block text-xs text-slate-500">Employees</span>
+          </div>
+          <div>
+            <strong class="block text-2xl text-blue-950">10,000</strong>
+            <span class="mt-1 block text-xs text-slate-500">m² Facility</span>
+          </div>
+        </div>
       </div>
-
     </div>
-
   </div>
-
 </section>
 
 
-    <section class="bg-slate-50 py-20 sm:py-28">
+    <section class="border-y border-slate-200 bg-slate-50 py-20 sm:py-28">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="mb-12 flex flex-col justify-between gap-5 sm:flex-row sm:items-end" data-reveal>
+        <div class="mb-12 flex flex-col justify-between gap-5 border-b border-slate-200 pb-8 sm:flex-row sm:items-end" data-reveal>
           <div>
             <p class="text-xs font-bold uppercase tracking-[.2em] text-blue-700">Our Capabilities</p>
-            <h2 class="mt-4 text-3xl font-bold text-slate-950 sm:text-5xl">Products & Systems</h2>
+            <h2 class="mt-4 text-3xl font-bold text-slate-950 sm:text-5xl">Products &amp; Systems</h2>
+            <p class="mt-4 max-w-2xl leading-8 text-slate-600">Integrated tooling and manufacturing solutions for modern production environments.</p>
           </div>
-          <a href="products.html" class="font-bold text-blue-800 hover:text-blue-600">
-            View All Products ↗
-          </a>
+         
         </div>
 
         <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
          
 
           <article
-            class="group overflow-hidden rounded-lg border border-slate-200 bg-white transition duration-300 hover:-translate-y-2 hover:shadow-xl"
+            class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl"
             data-reveal>
-            <div class="overflow-hidden">
-              <img src="https://thumbs.dreamstime.com/b/plastic-sprue-gate-cutting-sucction-pad-injectio-injection-manufacturing-process-component-automatic-handling-equipment-121458092.jpg?w=768"
+            <div class="h-60 overflow-hidden bg-slate-100">
+              <img src="./assets/images/hot-runner-dashboard.png"
                 alt="Industrial production equipment" loading="lazy"
-                class="h-56 w-full object-cover transition duration-700 group-hover:scale-105">
+                class="h-full w-full object-contain p-5 transition duration-700 group-hover:scale-105">
             </div>
-            <div class="p-6">
+            <div class="p-7">
               <p class="text-xs font-bold text-blue-700">01 / TECHNOLOGY</p>
-              <h3 class="mt-3 text-xl font-bold">Hot Runner Systems</h3>
-              <p class="mt-3 text-sm leading-6 text-slate-600">Hot runner solutions for injection molding.</p>
-              <a href="products.html" class="mt-5 inline-block font-bold text-blue-800">Explore ↗</a>
+              <h3 class="mt-3 text-2xl font-bold text-slate-950">Hot Runner Systems</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Precision hot runner solutions for controlled, repeatable injection molding.</p>
+              <a href="hot-runner.html" class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 font-bold text-blue-800">Explore <span>↗</span></a>
             </div>
           </article>
 
           <article
-            class="group overflow-hidden rounded-lg border border-slate-200 bg-white transition duration-300 hover:-translate-y-2 hover:shadow-xl"
+            class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl"
             data-reveal>
-            <div class="overflow-hidden">
+            <div class="h-60 overflow-hidden bg-slate-100">
               <img src="./assets/images/54.jpg"
                 alt="Industrial auxiliary equipment" loading="lazy"
-                class="h-56 w-full object-cover transition duration-700 group-hover:scale-105">
+                class="h-full w-full object-contain p-4 transition duration-700 group-hover:scale-105">
             </div>
-            <div class="p-6">
+            <div class="p-7">
               <p class="text-xs font-bold text-blue-700">02 / EQUIPMENT</p>
-              <h3 class="mt-3 text-xl font-bold">Auxiliary Equipment</h3>
-              <p class="mt-3 text-sm leading-6 text-slate-600">Equipment supporting molding operations.</p>
-              <a href="products.html" class="mt-5 inline-block font-bold text-blue-800">Explore ↗</a>
+              <h3 class="mt-3 text-2xl font-bold text-slate-950">Auxiliary Equipment</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Supporting equipment for stable temperature and efficient production processes.</p>
+              <a href="auxiliary-equipment.html" class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 font-bold text-blue-800">Explore <span>↗</span></a>
             </div>
           </article>
 
           <article
-            class="group overflow-hidden rounded-lg border border-slate-200 bg-white transition duration-300 hover:-translate-y-2 hover:shadow-xl"
+            class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl"
             data-reveal>
-            <div class="overflow-hidden">
-              <img src="./assets/images/28.jpg"
+            <div class="h-60 overflow-hidden bg-slate-100">
+              <img src="./assets/images/1.jpg"
                 alt="Industrial robot system" loading="lazy"
-                class="h-56 w-full object-cover transition duration-700 group-hover:scale-105">
+                class="h-full w-full object-contain p-4 transition duration-700 group-hover:scale-105">
             </div>
-            <div class="p-6">
+            <div class="p-7">
               <p class="text-xs font-bold text-blue-700">03 / AUTOMATION</p>
-              <h3 class="mt-3 text-xl font-bold">Robot Systems</h3>
-              <p class="mt-3 text-sm leading-6 text-slate-600">Robotic handling for manufacturing environments.</p>
-              <a href="products.html" class="mt-5 inline-block font-bold text-blue-800">Explore ↗</a>
+              <h3 class="mt-3 text-2xl font-bold text-slate-950">Robot Systems</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Robotic handling solutions for safer, faster and more repeatable operations.</p>
+              <a href="robot-systems.html" class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5 font-bold text-blue-800">Explore <span>↗</span></a>
             </div>
           </article>
         </div>
@@ -183,73 +223,74 @@
 
     <section class="py-20 sm:py-28">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="max-w-2xl" data-reveal>
+        <div class="max-w-2xl border-l-4 border-amber-400 pl-6" data-reveal>
           <p class="text-xs font-bold uppercase tracking-[.2em] text-blue-700">
             Industries We Serve
           </p>
-          <h2 class="mt-4 text-3xl font-bold sm:text-5xl">
+          <h2 class="mt-4 text-3xl font-bold text-slate-950 sm:text-5xl">
             Solutions for demanding applications.
           </h2>
+          <p class="mt-5 leading-8 text-slate-600">Engineering support tailored to the quality, volume and compliance requirements of each sector.</p>
         </div>
 
-        <div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-slate-200 bg-slate-200 sm:grid-cols-2 lg:grid-cols-4">
 
           <!-- Automotive -->
           <div
-            class="group rounded-xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-700 hover:shadow-xl sm:p-8"
+            class="group bg-white p-7 transition duration-300 hover:z-10 hover:bg-blue-950 sm:p-8"
             data-reveal>
             <div
-              class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700 transition duration-300 group-hover:bg-blue-700 group-hover:text-white">
+              class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700 transition duration-300 group-hover:bg-amber-400 group-hover:text-slate-950">
               <i class="fa-solid fa-car-side" aria-hidden="true"></i>
             </div>
-            <p class="mt-6 text-sm font-bold tracking-widest text-blue-700">01</p>
-            <h3 class="mt-2 text-xl font-bold text-slate-900">Automotive</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-600">
+            <p class="mt-6 text-sm font-bold tracking-widest text-blue-700 group-hover:text-blue-300">01</p>
+            <h3 class="mt-2 text-xl font-bold text-slate-900 group-hover:text-white">Automotive</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600 group-hover:text-blue-100">
               Precision tooling for automotive components and demanding production requirements.
             </p>
           </div>
 
           <!-- Electronics -->
           <div
-            class="group rounded-xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-700 hover:shadow-xl sm:p-8"
+            class="group bg-white p-7 transition duration-300 hover:z-10 hover:bg-blue-950 sm:p-8"
             data-reveal>
             <div
-              class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700 transition duration-300 group-hover:bg-blue-700 group-hover:text-white">
+              class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700 transition duration-300 group-hover:bg-amber-400 group-hover:text-slate-950">
               <i class="fa-solid fa-microchip" aria-hidden="true"></i>
             </div>
-            <p class="mt-6 text-sm font-bold tracking-widest text-blue-700">02</p>
-            <h3 class="mt-2 text-xl font-bold text-slate-900">Electronics</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-600">
+            <p class="mt-6 text-sm font-bold tracking-widest text-blue-700 group-hover:text-blue-300">02</p>
+            <h3 class="mt-2 text-xl font-bold text-slate-900 group-hover:text-white">Electronics</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600 group-hover:text-blue-100">
               Reliable tooling solutions for electronic housings and precision components.
             </p>
           </div>
 
           <!-- Smart Home -->
           <div
-            class="group rounded-xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-700 hover:shadow-xl sm:p-8"
+            class="group bg-white p-7 transition duration-300 hover:z-10 hover:bg-blue-950 sm:p-8"
             data-reveal>
             <div
-              class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700 transition duration-300 group-hover:bg-blue-700 group-hover:text-white">
+              class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700 transition duration-300 group-hover:bg-amber-400 group-hover:text-slate-950">
               <i class="fa-solid fa-house-signal" aria-hidden="true"></i>
             </div>
-            <p class="mt-6 text-sm font-bold tracking-widest text-blue-700">03</p>
-            <h3 class="mt-2 text-xl font-bold text-slate-900">Smart Home</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-600">
+            <p class="mt-6 text-sm font-bold tracking-widest text-blue-700 group-hover:text-blue-300">03</p>
+            <h3 class="mt-2 text-xl font-bold text-slate-900 group-hover:text-white">Smart Home</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600 group-hover:text-blue-100">
               Manufacturing solutions for smart devices and connected living products.
             </p>
           </div>
 
           <!-- Healthcare -->
           <div
-            class="group rounded-xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-700 hover:shadow-xl sm:p-8"
+            class="group bg-white p-7 transition duration-300 hover:z-10 hover:bg-blue-950 sm:p-8"
             data-reveal>
             <div
-              class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700 transition duration-300 group-hover:bg-blue-700 group-hover:text-white">
+              class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700 transition duration-300 group-hover:bg-amber-400 group-hover:text-slate-950">
               <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>
             </div>
-            <p class="mt-6 text-sm font-bold tracking-widest text-blue-700">04</p>
-            <h3 class="mt-2 text-xl font-bold text-slate-900">Healthcare</h3>
-            <p class="mt-3 text-sm leading-6 text-slate-600">
+            <p class="mt-6 text-sm font-bold tracking-widest text-blue-700 group-hover:text-blue-300">04</p>
+            <h3 class="mt-2 text-xl font-bold text-slate-900 group-hover:text-white">Healthcare</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600 group-hover:text-blue-100">
               Tooling for healthcare-related products and precision-molded components.
             </p>
           </div>
@@ -571,18 +612,17 @@
 
 
 
-    <section class="bg-blue-950 py-20 text-white">
-      <div
-        class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-4 sm:px-6 md:flex-row md:items-center"
-        data-reveal>
+    <section class="relative overflow-hidden bg-blue-950 py-20 text-white">
+      <div class="absolute inset-0 bg-[linear-gradient(120deg,rgba(255,255,255,.03),transparent_45%),radial-gradient(circle_at_85%_30%,rgba(59,130,246,.35),transparent_35%)]" aria-hidden="true"></div>
+      <div class="relative mx-auto grid max-w-7xl items-center gap-8 px-4 sm:px-6 md:grid-cols-[1fr_auto]" data-reveal>
         <div>
-          <p class="text-xs font-bold uppercase tracking-widest text-blue-300">Let's Engineer Together</p>
-          <h2 class="mt-4 text-3xl font-bold sm:text-4xl">Have a tooling project in mind?</h2>
-          <p class="mt-4 leading-7 text-blue-100">Tell us about your manufacturing requirements.</p>
+          <p class="text-xs font-bold uppercase tracking-[.22em] text-amber-400">Let's Engineer Together</p>
+          <h2 class="mt-4 max-w-3xl text-3xl font-bold sm:text-5xl">Have a tooling or automation project in mind?</h2>
+          <p class="mt-5 max-w-2xl leading-8 text-blue-100">Share your application, performance requirements and production targets with our team.</p>
         </div>
         <a href="contact.html"
-          class="rounded bg-amber-400 px-6 py-4 font-bold text-slate-950 transition duration-300 hover:-translate-y-1 hover:bg-amber-300">
-          Discuss Your Project ↗
+          class="inline-flex items-center justify-center gap-3 rounded bg-amber-400 px-7 py-4 font-bold text-slate-950 transition duration-300 hover:-translate-y-1 hover:bg-amber-300">
+          Discuss Your Project <span aria-hidden="true">↗</span>
         </a>
       </div>
     </section>
@@ -591,7 +631,7 @@
 
 
     <!-- FAQ Section -->
-    <section id="faq" class="bg-white py-20 sm:py-28">
+    <section id="faq" class="border-b border-slate-200 bg-slate-50 py-20 sm:py-28">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         <div class="mx-auto max-w-3xl text-center" data-reveal>
@@ -608,7 +648,7 @@
           </p>
         </div>
 
-        <div id="faq-list" class="mx-auto mt-12 max-w-4xl space-y-4" data-reveal></div>
+        <div id="faq-list" class="mx-auto mt-12 max-w-4xl space-y-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm sm:p-5" data-reveal></div>
 
         <div class="mt-12 text-center" data-reveal>
           <p class="text-slate-600">
@@ -627,7 +667,7 @@
     <!-- End FAQ Section -->
 
 <!-- Client Reviews Section -->
-<section id="reviews" class="bg-slate-50 py-20 sm:py-28">
+<section id="reviews" class="bg-white py-20 sm:py-28">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
     <div class="mx-auto max-w-3xl text-center" data-reveal>
@@ -668,6 +708,76 @@
   </main>
 
   <div id="site-footer"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const slider = document.getElementById("home-slider");
+      const slides = Array.from(document.querySelectorAll(".home-slide"));
+      const dots = Array.from(document.querySelectorAll("[data-slide-dot]"));
+      const previous = document.getElementById("home-slider-prev");
+      const next = document.getElementById("home-slider-next");
+
+      if (!slider || slides.length === 0) return;
+
+      let activeIndex = 0;
+      let autoplayId;
+
+      function showSlide(index) {
+        activeIndex = (index + slides.length) % slides.length;
+
+        slides.forEach((slide, slideIndex) => {
+          slide.classList.remove("translate-x-0", "-translate-x-full", "translate-x-full", "opacity-0", "opacity-100");
+          slide.setAttribute("aria-hidden", String(slideIndex !== activeIndex));
+
+          if (slideIndex === activeIndex) {
+            slide.classList.add("translate-x-0", "opacity-100");
+          } else if (slideIndex < activeIndex) {
+            slide.classList.add("-translate-x-full", "opacity-0");
+          } else {
+            slide.classList.add("translate-x-full", "opacity-0");
+          }
+        });
+
+        dots.forEach((dot, dotIndex) => {
+          const isActive = dotIndex === activeIndex;
+          dot.setAttribute("aria-current", String(isActive));
+          dot.classList.toggle("w-8", isActive);
+          dot.classList.toggle("bg-amber-400", isActive);
+          dot.classList.toggle("w-2", !isActive);
+          dot.classList.toggle("bg-white/50", !isActive);
+        });
+      }
+
+      function startAutoplay() {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        window.clearInterval(autoplayId);
+        autoplayId = window.setInterval(() => showSlide(activeIndex + 1), 6500);
+      }
+
+      previous?.addEventListener("click", () => {
+        showSlide(activeIndex - 1);
+        startAutoplay();
+      });
+
+      next?.addEventListener("click", () => {
+        showSlide(activeIndex + 1);
+        startAutoplay();
+      });
+
+      dots.forEach((dot, index) => dot.addEventListener("click", () => {
+        showSlide(index);
+        startAutoplay();
+      }));
+
+      slider.addEventListener("mouseenter", () => window.clearInterval(autoplayId));
+      slider.addEventListener("mouseleave", startAutoplay);
+      slider.addEventListener("focusin", () => window.clearInterval(autoplayId));
+      slider.addEventListener("focusout", startAutoplay);
+
+      showSlide(0);
+      startAutoplay();
+    });
+  </script>
 </body>
 
 </html>

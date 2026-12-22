@@ -1,0 +1,526 @@
+{
+  "category": "Industrial Robots",
+  "brand": "BSJ Automation Robot",
+  "source": "BSJ Catalogue _compressed.pdf",
+  "products": [
+    {
+      "id": "s5-b-unilateral-five-axis-manipulator",
+      "name": "S5-B Series Unilateral Five-Axis Full-Servo Dual-Section Dual-Arm Manipulator",
+      "category": "Injection Moulding Robot / Manipulator",
+      "pages": [2, 3],
+      "features": [
+        "All-axis servo motor drive",
+        "Multi-point parking and arrangement",
+        "High-load structure with lightweight design",
+        "Fast, smooth and accurate positioning",
+        "Suitable for IML removal, embedding and related functions",
+        "Smooth operation"
+      ],
+      "controller_features": [
+        "Interactive colour-screen interface",
+        "Records 20 moulds",
+        "12 built-in fixed programs",
+        "Editable teaching programs",
+        "User management",
+        "Automatic fault detection and alarm recording",
+        "Can indicate movements at 0.01-second operation intervals",
+        "Reserved connections for conveyor belts and receiving tables",
+        "Optional CE specifications (EUROMAP and SPI)"
+      ],
+      "general_specs": {
+        "traverse_drive": "AC servo motor",
+        "model_of_eoat": "Two suction / two fixtures",
+        "max_loading_kg": 5,
+        "air_consumption_nl_cycle": 4,
+        "dry_cycle_time_seconds": "6.7–6.8",
+        "cycle_time_seconds": "approximately 8–12",
+        "power_source_kva": "3–3.5"
+      },
+      "models": [
+        {
+          "model": "S5-700ID",
+          "recommended_imm_tonnage": "60T–120T",
+          "traverse_stroke_mm": 1230,
+          "crosswise_stroke_mm": 450,
+          "vertical_stroke_mm": 700,
+          "dry_take_out_time_s": 1.3,
+          "dry_cycle_time_s": 6.7,
+          "weight_kg": 260
+        },
+        {
+          "model": "S5-800ID",
+          "recommended_imm_tonnage": "120T–160T",
+          "traverse_stroke_mm": 1380,
+          "crosswise_stroke_mm": 620,
+          "vertical_stroke_mm": 800,
+          "dry_take_out_time_s": 1.4,
+          "dry_cycle_time_s": 6.8,
+          "weight_kg": 260
+        },
+        {
+          "model": "S5-900ID",
+          "recommended_imm_tonnage": "160T–280T",
+          "traverse_stroke_mm": 1500,
+          "crosswise_stroke_mm": 620,
+          "vertical_stroke_mm": 900,
+          "dry_take_out_time_s": 1.5,
+          "dry_cycle_time_s": 7.1,
+          "weight_kg": 270
+        }
+      ],
+      "source_notes": "Values transcribed from the catalogue table; some merged table cells apply across model rows."
+    },
+    {
+      "id": "s5-a-frame-five-axis-manipulator",
+      "name": "S5-A Series Frame Five-Axis Full-Servo Dual-Section Dual-Arm Manipulator",
+      "category": "Injection Moulding Robot / Manipulator",
+      "pages": [4, 5],
+      "features": [
+        "All-axis servo motor drive",
+        "Multi-point parking and arrangement",
+        "High-load lightweight structure",
+        "Fast and accurate positioning",
+        "Suitable for IML removal and embedding",
+        "Smooth operation"
+      ],
+      "controller_features": [
+        "Interactive interface",
+        "Chinese/English language switching",
+        "Stores up to 1000 mould memories",
+        "Each mould group can store up to 400 step instructions",
+        "Large-capacity built-in functions",
+        "Automatic fault detection and alarm recording",
+        "Reserved peripheral equipment connections"
+      ],
+      "general_specs": {
+        "traverse_drive": "AC servo motor",
+        "model_of_eoat": "Two suction / two fixtures",
+        "max_loading_kg": 10,
+        "air_consumption_nl_cycle": 4
+      },
+      "models": [
+        {
+          "model": "S5-TH900WD",
+          "recommended_imm_tonnage": "160T–280T",
+          "power_source_kva": 2.91,
+          "traverse_stroke_mm": 1340,
+          "crosswise_stroke_mm": 490,
+          "vertical_stroke_mm": 900,
+          "max_loading_kg": 10,
+          "dry_take_out_time_s": 1.5,
+          "dry_cycle_time_s": 5.61,
+          "weight_kg": 290
+        },
+        {
+          "model": "S5-TH1000WD",
+          "recommended_imm_tonnage": "280T–320T",
+          "power_source_kva": 2.91,
+          "traverse_stroke_mm": 1340,
+          "crosswise_stroke_mm": 490,
+          "vertical_stroke_mm": 1000,
+          "max_loading_kg": 10,
+          "weight_kg": 290
+        },
+        {
+          "model": "S5-TH1200WD",
+          "recommended_imm_tonnage": "320T–500T",
+          "power_source_kva": 3.72,
+          "traverse_stroke_mm": 1540,
+          "crosswise_stroke_mm": 610,
+          "vertical_stroke_mm": 1200,
+          "max_loading_kg": 12,
+          "dry_take_out_time_s": 2.7,
+          "dry_cycle_time_s": 7.91,
+          "weight_kg": 430
+        },
+        {
+          "model": "S5-TH1300WD",
+          "recommended_imm_tonnage": "500T–700T",
+          "power_source_kva": 3.72,
+          "traverse_stroke_mm": 1640,
+          "crosswise_stroke_mm": 610,
+          "vertical_stroke_mm": 1300,
+          "max_loading_kg": 12,
+          "weight_kg": 430
+        },
+        {
+          "model": "S5-TH1500WD",
+          "recommended_imm_tonnage": "600T–800T",
+          "power_source_kva": 3.5,
+          "traverse_stroke_mm": 2140,
+          "crosswise_stroke_mm": 850,
+          "vertical_stroke_mm": 1500,
+          "max_loading_kg": 15,
+          "dry_take_out_time_s": 3.61,
+          "dry_cycle_time_s": 10.85,
+          "weight_kg": 550
+        },
+        {
+          "model": "S5-TH1800WD",
+          "recommended_imm_tonnage": "800T–1200T",
+          "power_source_kva": 3.5,
+          "traverse_stroke_mm": 2650,
+          "crosswise_stroke_mm": 900,
+          "vertical_stroke_mm": 1800,
+          "max_loading_kg": 18,
+          "dry_take_out_time_s": 3.8,
+          "dry_cycle_time_s": 11,
+          "weight_kg": 600
+        }
+      ]
+    },
+    {
+      "id": "lightweight-open-bull-head-manipulator",
+      "name": "Lightweight Fully Open Bull Head Manipulator",
+      "category": "Injection Moulding Robot / Manipulator",
+      "pages": [6],
+      "recommended_imm_tonnage": "300T–450T",
+      "applications": [
+        "Long-shaped products",
+        "Heavy product removal",
+        "Car bumpers",
+        "Air-conditioner shells"
+      ],
+      "controller_features": [
+        "Interactive interface",
+        "Chinese/English switching",
+        "Automatic fault detection and alarm recording",
+        "Stores 100 mould memories",
+        "Reserved peripheral connections"
+      ],
+      "models": [],
+      "source_notes": "The page does not show a legible model number or full specification table."
+    },
+    {
+      "id": "heavy-duty-open-bull-head-manipulator",
+      "name": "Heavy-Duty Fully Open Bull Head Manipulator",
+      "category": "Injection Moulding Robot / Manipulator",
+      "pages": [7, 8, 9],
+      "recommended_imm_tonnage": "450T–2000T (page heading)",
+      "features": [
+        "All-axis servo motor drive",
+        "Multi-point parking and arrangement",
+        "High-load lightweight structure",
+        "Fast and accurate positioning",
+        "Suitable for IML removal and embedding"
+      ],
+      "controller_features": [
+        "Interactive interface",
+        "Chinese/English switching",
+        "Stores 1000 mould memories, up to 400 steps per set",
+        "Automatic fault detection and alarm recording",
+        "Reserved peripheral connections"
+      ],
+      "models": [
+        {
+          "model": "S3-TN1000WS",
+          "recommended_imm_tonnage": "200T–300T",
+          "traverse_stroke_mm": 1360,
+          "crosswise_stroke_mm": 740,
+          "vertical_stroke_mm": 1000,
+          "max_loading_kg": "8–10",
+          "dry_take_out_time_s": 1.5,
+          "dry_cycle_time_s": 6,
+          "weight_kg": 270
+        },
+        {
+          "model": "S3-TN1200WS",
+          "recommended_imm_tonnage": "300T–480T",
+          "traverse_stroke_mm": 1550,
+          "crosswise_stroke_mm": 860,
+          "vertical_stroke_mm": 1200,
+          "max_loading_kg": "8–10",
+          "dry_take_out_time_s": 1.8,
+          "dry_cycle_time_s": 7,
+          "weight_kg": 300
+        },
+        {
+          "model": "S3-TN1300WS",
+          "recommended_imm_tonnage": "480T–600T",
+          "traverse_stroke_mm": 1650,
+          "crosswise_stroke_mm": 860,
+          "vertical_stroke_mm": 1300,
+          "max_loading_kg": "8–10",
+          "weight_kg": 300
+        },
+        {
+          "model": "S3-TN1500WS",
+          "recommended_imm_tonnage": "600T–800T",
+          "traverse_stroke_mm": 2100,
+          "crosswise_stroke_mm": 1080,
+          "vertical_stroke_mm": 1500,
+          "max_loading_kg": "10–20",
+          "dry_take_out_time_s": 2.7,
+          "dry_cycle_time_s": 10,
+          "weight_kg": 400
+        },
+        {
+          "model": "S3-TN1800WS",
+          "recommended_imm_tonnage": "800T–1200T",
+          "traverse_stroke_mm": 2650,
+          "crosswise_stroke_mm": 1530,
+          "vertical_stroke_mm": 1800,
+          "max_loading_kg": "10–20",
+          "dry_take_out_time_s": 5,
+          "dry_cycle_time_s": 17,
+          "weight_kg": 680
+        },
+        {
+          "model": "S3-TN2000WS",
+          "recommended_imm_tonnage": "1200T–1500T",
+          "traverse_stroke_mm": 2650,
+          "crosswise_stroke_mm": 1530,
+          "vertical_stroke_mm": 2000,
+          "max_loading_kg": "10–20",
+          "dry_take_out_time_s": 6.3,
+          "dry_cycle_time_s": 17,
+          "weight_kg": 680
+        },
+        {
+          "model": "S3-TN2200WS",
+          "recommended_imm_tonnage": "1500T–2000T",
+          "traverse_stroke_mm": 3050,
+          "crosswise_stroke_mm": 1830,
+          "vertical_stroke_mm": 2200,
+          "max_loading_kg": "20–60",
+          "dry_take_out_time_s": 6.6,
+          "dry_cycle_time_s": 25,
+          "weight_kg": 1450
+        },
+        {
+          "model": "S3-TN2500WS",
+          "recommended_imm_tonnage": "2000T–2500T",
+          "traverse_stroke_mm": 3500,
+          "crosswise_stroke_mm": 1830,
+          "vertical_stroke_mm": 2500,
+          "max_loading_kg": "20–60",
+          "dry_cycle_time_s": 25,
+          "weight_kg": 1450
+        },
+        {
+          "model": "S3-TN3000WS",
+          "recommended_imm_tonnage": "2500T–3000T",
+          "traverse_stroke_mm": 4000,
+          "crosswise_stroke_mm": 2310,
+          "vertical_stroke_mm": 3000,
+          "max_loading_kg": "20–60",
+          "dry_cycle_time_s": 37,
+          "weight_kg": 1800
+        }
+      ]
+    },
+    {
+      "id": "swing-arm-robot",
+      "name": "Swing-Arm Robot",
+      "category": "Injection Moulding Robot",
+      "pages": [10, 11],
+      "imm_size": "100T–220T",
+      "features": [
+        "Take-out of products and sprues",
+        "Single-function configuration clamps products",
+        "Full-function configuration removes products and sprues",
+        "One-axis servo models BRP650V, BRP750V and BRP850V",
+        "Catalogue claims 10–30% productivity increase after installation"
+      ],
+      "controller_features": [
+        "Palm controller with dialogue-style interface",
+        "Changeable display language",
+        "Eight built-in programs",
+        "L/U take-out function"
+      ],
+      "models": [
+        {
+          "model": "D650V",
+          "recommended_imm_tonnage": "100T–180T",
+          "vertical_stroke_mm": 650,
+          "crosswise_stroke_mm": 120,
+          "swing_angle_degrees": "30–90",
+          "dry_take_out_time_s": 1.3,
+          "dry_cycle_time_s": 5.5,
+          "air_consumption_nl_cycle": 3,
+          "weight_kg": 36
+        },
+        {
+          "model": "D750V",
+          "recommended_imm_tonnage": "100T–220T",
+          "vertical_stroke_mm": 750,
+          "crosswise_stroke_mm": 120,
+          "swing_angle_degrees": "30–90",
+          "dry_take_out_time_s": 1.3,
+          "dry_cycle_time_s": 5.5,
+          "air_consumption_nl_cycle": 3,
+          "weight_kg": 38
+        }
+      ]
+    },
+    {
+      "id": "side-entry-iml-robot",
+      "name": "Side Entry Robot for IML (In-Mold Labeling) Application",
+      "category": "Injection Moulding Robot",
+      "pages": [12],
+      "features": [
+        "High-speed operation and shorter cycle time",
+        "Accurate label placement",
+        "Servo control",
+        "Stable operation and low maintenance",
+        "Custom design to IMM and product requirements"
+      ],
+      "applications": [
+        "In-mold labeling",
+        "Container IML",
+        "Curved-surface labeling",
+        "Multi-cavity production"
+      ],
+      "industries": [
+        "Food packaging",
+        "Dairy products",
+        "Ice cream",
+        "Paint and coatings",
+        "Cosmetics",
+        "Household products",
+        "Beverage packaging",
+        "Pharmaceutical",
+        "Automotive",
+        "Electronics"
+      ],
+      "models": []
+    },
+    {
+      "id": "six-axis-robot-r6-1014-u6-1014",
+      "name": "Six-Axis Robot R6-1014 / U6-1014",
+      "category": "Industrial Robot",
+      "pages": [38],
+      "features": [
+        "Compact design",
+        "Flexible joint configuration",
+        "Suitable for confined installation spaces",
+        "Applications include dispensing, labeling, handling and assembly"
+      ],
+      "specifications": {
+        "motion_radius_mm": 1400,
+        "rated_load_kg": 7,
+        "maximum_load_kg": 10,
+        "repeat_positioning_accuracy_mm": "±0.05",
+        "body_weight_kg": 150,
+        "protection_class": "IP54",
+        "joint_range_degrees": {
+          "J1": "±180",
+          "J2": "-155 to +85",
+          "J3": "-83 to +147",
+          "J4": "±157",
+          "J5": "±105",
+          "J6": "±360"
+        },
+        "power_connector": "220 V, 50 Hz",
+        "total_motor_power_w": 5300,
+        "communication_interfaces": [
+          "MODBUS-485",
+          "MODBUS-232",
+          "MODBUS-TCP",
+          "TCP/IP",
+          "I/O"
+        ],
+        "installation_environment": "0–45°C; 20–75% RH",
+        "mounting_mode": "Horizontal mounting / flip-flopping"
+      }
+    },
+    {
+      "id": "six-axis-robot-r6-2017-u6-2017",
+      "name": "Six-Axis Robot R6-2017 / U6-2017",
+      "category": "Industrial Robot",
+      "pages": [39],
+      "features": [
+        "Medium-load six-axis industrial robot",
+        "Designed for complex applications",
+        "Compact and simple mechanical structure",
+        "Applications include loading/unloading, injection moulding, die casting, assembly, grinding, welding and stamping"
+      ],
+      "specifications": {
+        "motion_radius_mm": 1700,
+        "rated_load_kg": 15,
+        "maximum_load_kg": 20,
+        "repeat_positioning_accuracy_mm": "±0.05",
+        "body_weight_kg": 235,
+        "protection_class": "IP54",
+        "joint_range_degrees": {
+          "J1": "±180",
+          "J2": "-162 to +88",
+          "J3": "-85 to +150",
+          "J4": "±162",
+          "J5": "±105",
+          "J6": "±360"
+        },
+        "power_connector": "220 V, 50 Hz",
+        "total_motor_power_w": 6350,
+        "communication_interfaces": [
+          "MODBUS-485",
+          "MODBUS-232",
+          "MODBUS-TCP",
+          "TCP/IP",
+          "I/O"
+        ],
+        "installation_environment": "0–45°C; 20–75% RH",
+        "mounting_mode": "Horizontal mounting / flip-flopping"
+      }
+    },
+    {
+      "id": "welding-robot-u6-0616w",
+      "name": "Welding Robot U6-0616W",
+      "category": "Industrial Welding Robot",
+      "pages": [40],
+      "features": [
+        "Gear-drive mechanism",
+        "High moment-of-inertia motion characteristics",
+        "Built-in arm cable and J1 shaft-body cable",
+        "Compact design for tight spaces"
+      ],
+      "application": "Arc welding",
+      "specifications": {
+        "motion_radius_mm": 1600,
+        "rated_load_kg": 6,
+        "maximum_load_kg": 6,
+        "repeat_positioning_accuracy_mm": "±0.05",
+        "body_weight_kg": 220,
+        "protection_class": "IP54",
+        "joint_range_degrees": {
+          "J1": "±170",
+          "J2": "-140 to +90",
+          "J3": "-85 to +135",
+          "J4": "±180",
+          "J5": "±130",
+          "J6": "±350"
+        },
+        "total_motor_power_w": 4550,
+        "power_connector": "220 V, 50 Hz",
+        "communication_interfaces": [
+          "MODBUS-485",
+          "MODBUS-232",
+          "MODBUS-TCP",
+          "TCP/IP",
+          "I/O"
+        ],
+        "installation_environment": "0–45°C; 20–75% RH",
+        "mounting_mode": "Horizontal mounting / flip-flopping"
+      }
+    },
+    {
+      "id": "welding-robot-u6-0618w",
+      "name": "Welding Robot U6-0618W",
+      "category": "Industrial Welding Robot",
+      "pages": [40],
+      "features": [
+        "Gear-drive mechanism",
+        "Built-in arm cable and J1 shaft-body cable",
+        "Compact design for tight spaces"
+      ],
+      "application": "Arc welding",
+      "source_notes": "U6-0618W is named on the page, but the visible technical table is labelled U6-0616W. Do not assume the displayed specifications apply to U6-0618W without confirmation."
+    }
+  ],
+  "notes": [
+    "This JSON contains robot and manipulator products only, not the catalogue's dryers, mixers, controllers or other auxiliary equipment.",
+    "An empty models array means the catalogue page did not provide a readable model/specification table.",
+    "Some catalogue tables contain merged cells or unclear values. Verify technical specifications with BSJ before publishing.",
+    "The catalogue does not provide product prices, stock status, warranty terms or delivery timelines."
+  ]
+}

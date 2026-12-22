@@ -38,14 +38,43 @@ function renderHeader() {
         </button>
 
         <div class="hidden md:flex items-center gap-5 lg:gap-7">
-          ${SITE_CONFIG.navigation.map(item => `
-            <a href="${item.url}"
-              ${currentPage === item.url ? 'aria-current="page"' : ""}
-              class="text-sm font-semibold transition hover:text-blue-700
-              ${currentPage === item.url ? "text-blue-800" : "text-slate-600"}">
-              ${item.label}
-            </a>
-          `).join("")}
+          ${SITE_CONFIG.navigation.map(item => {
+            if (item.label === "Products") {
+              return `
+                <div class="relative group">
+                  <a href="${item.url}"
+                    ${currentPage === item.url ? 'aria-current="page"' : ""}
+                    class="inline-flex items-center gap-1 text-sm font-semibold transition hover:text-blue-700
+                    ${currentPage === item.url ? "text-blue-800" : "text-slate-600"}">
+                    ${item.label}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                      class="transition-transform group-hover:rotate-180" aria-hidden="true">
+                      <path d="m6 9 6 6 6-6"/>
+                    </svg>
+                  </a>
+                  <div class="invisible absolute left-1/2 top-full z-50 w-64 -translate-x-1/2 pt-3 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                    <div class="overflow-hidden rounded-lg border border-slate-200 bg-white py-2 shadow-xl">
+                      <a href="hot-runner.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-800">Hot Runner Systems</a>
+                      <a href="auxiliary-equipment.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-800">Auxiliary Equipment</a>
+                      <a href="robot-systems.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-800">Robot Systems</a>
+                      <a href="oil-type-mold-temperature-controller.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-800">Oil-Type Controllers</a>
+                      <a href="water-type-mold-temperature-controller.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-800">Water-Type Controllers</a>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }
+
+            return `
+              <a href="${item.url}"
+                ${currentPage === item.url ? 'aria-current="page"' : ""}
+                class="text-sm font-semibold transition hover:text-blue-700
+                ${currentPage === item.url ? "text-blue-800" : "text-slate-600"}">
+                ${item.label}
+              </a>
+            `;
+          }).join("")}
 
           <a href="contact.html"
             class="inline-flex items-center gap-2 rounded bg-blue-950 px-5 py-3 text-sm font-bold text-white transition duration-300 hover:-translate-y-1 hover:bg-blue-700">
@@ -56,13 +85,32 @@ function renderHeader() {
 
       <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white md:hidden">
         <div class="mx-auto max-w-7xl px-4 pb-5">
-          ${SITE_CONFIG.navigation.map(item => `
-            <a href="${item.url}"
-              class="flex items-center justify-between border-b border-slate-100 py-4 text-sm font-semibold
-              ${currentPage === item.url ? "text-blue-800" : "text-slate-700"}">
-              ${item.label}<span>↗</span>
-            </a>
-          `).join("")}
+          ${SITE_CONFIG.navigation.map(item => {
+            if (item.label === "Products") {
+              return `
+                <details class="border-b border-slate-100">
+                  <summary class="flex cursor-pointer list-none items-center justify-between py-4 text-sm font-semibold ${currentPage === item.url ? "text-blue-800" : "text-slate-700"}">
+                    ${item.label}<span aria-hidden="true">⌄</span>
+                  </summary>
+                  <div class="pb-3 pl-4">
+                    <a href="hot-runner.html" class="block py-3 text-sm text-slate-600">Hot Runner Systems</a>
+                    <a href="auxiliary-equipment.html" class="block py-3 text-sm text-slate-600">Auxiliary Equipment</a>
+                    <a href="robot-systems.html" class="block py-3 text-sm text-slate-600">Robot Systems</a>
+                    <a href="oil-type-mold-temperature-controller.html" class="block py-3 text-sm text-slate-600">Oil-Type Controllers</a>
+                    <a href="water-type-mold-temperature-controller.html" class="block py-3 text-sm text-slate-600">Water-Type Controllers</a>
+                  </div>
+                </details>
+              `;
+            }
+
+            return `
+              <a href="${item.url}"
+                class="flex items-center justify-between border-b border-slate-100 py-4 text-sm font-semibold
+                ${currentPage === item.url ? "text-blue-800" : "text-slate-700"}">
+                ${item.label}<span>↗</span>
+              </a>
+            `;
+          }).join("")}
 
           <a href="contact.html"
             class="mt-4 flex justify-center rounded bg-blue-950 px-5 py-3 font-bold text-white transition hover:bg-blue-700">

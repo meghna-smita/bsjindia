@@ -1,50 +1,6 @@
 {
   "products": [
-    {
-      "id": "hrtc",
-      "name": "HRTC Hot Runner Temperature Controller",
-      "category": "temperature",
-      "categoryName": "Temperature Controller",
-      "image": "./assets/images/53.jpg",
-      "imageAlt": "HRTC Hot Runner Temperature Controller",
-      "features": [
-        "Supports J or K type thermocouples.",
-        "Temperature control range from 45°C to 550°C.",
-        "Dynamic cold-junction compensation.",
-        "CMMR noise rejection greater than 100 dB.",
-        "10 Hz sampling with ±0.5°C temperature stability."
-      ],
-      "specifications": [
-        [
-          "Ambient temperature",
-          "0°C to 55°C"
-        ],
-        [
-          "Relative humidity",
-          "10% to 95%"
-        ],
-        [
-          "Transmit temperature",
-          "-40°C to 70°C"
-        ],
-        [
-          "Power supply",
-          "AC 185-245 V, 50/60 Hz"
-        ],
-        [
-          "Temperature test precision",
-          "±1%"
-        ],
-        [
-          "Repeat test precision",
-          "±0.1%"
-        ],
-        [
-          "Single-point load",
-          "15 A / 3500 W at 220 V"
-        ]
-      ]
-    },
+  
     {
       "id": "water",
       "name": "Water-Type Mold Temperature Controller",
