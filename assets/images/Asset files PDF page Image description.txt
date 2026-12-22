@@ -1,32 +1,40 @@
-Source PDF: DOCprjt.pdf (26 pages)
+Source PDF: DOC-20261203-WA0016.pdf (44 pages)
 
 Asset file	PDF page	Image description
-1.jpg, 2.jpg	—	Not found in DOCprjt.pdf
-3.jpg–26.jpg	—	Not found in DOCprjt.pdf
-27.jpg	—	Not found in DOCprjt.pdf
-28.jpg, 31.jpg, 32.jpg	—	Not found in DOCprjt.pdf
-29.jpg, 30.jpg	—	Not found in DOCprjt.pdf
-33.jpg, 34.jpg	—	Not found in DOCprjt.pdf
-35.jpg–42.jpg	25	Y800 mold-monitoring system and accessories
-43.jpg, 44.jpg	—	Not found in DOCprjt.pdf
-45.jpg, 72.jpg	11	Standard hopper dryer
-46.jpg, 67.jpg, 68.jpg	12	Stainless-steel hopper dryer
-47.jpg, 48.jpg, 56.jpg, 57.jpg, 62.jpg	17	NPM low-speed granulator series
-49.jpg–52.jpg	—	Not found in DOCprjt.pdf
-53.jpg	2	HRTC hot-runner temperature controller
-54.jpg, 55.jpg, 58.jpg, 64.jpg	3	Water-type mold-temperature-controller images
-59.jpg	7	ND series honeycomb rotor dehumidifier
-60.jpg, 61.jpg, 66.jpg	18	Application/installation diagrams
-63.jpg	5	Oil-type mold-temperature controller
-65.jpg	15	Water/air industrial chiller
-69.jpg, 70.jpg	13	NAL suction-machine series
-71.jpg	14	NAL suction-machine series
-73.jpg	9	NSD series honeycomb rotor dehumidifier
-nsd-series-honeycomb-rotor-dehumidifier.jpg	9	NSD series honeycomb rotor dehumidifier
-medium-speed-pulverizer.jpg	19	Medium-speed pulverizer
-strong-fast-granulators.jpg	20	Strong and fast granulators
-color-volume-masterbatch-measuring-machine.jpg	22	Color volume master-batch measuring machine
-vibrating-screener.jpg	23	Vibrating screener
-horizontal-color-mixer.jpg	23	Horizontal color mixer
-vertical-color-mixer.jpg	24	Vertical color mixer
-vertical-stirrer.jpg	24	Vertical stirrer
+1.jpg–12.jpg	40	Application-case photos
+13.jpg–18.jpg	41	Engineering-case photos
+19.jpg–24.jpg	42	Engineering-case photos
+25.jpg–27.jpg	43	Engineering-case photos
+28.jpg	2	S5-B robot
+29.jpg	4	S5-A robot
+30.jpg	6	Lightweight open-bull-head robot
+31.jpg	7	Heavy-duty open-bull-head robot
+32.jpg	8	Bull-head manipulator
+33.jpg	10	Swing-arm robot
+34.jpg, 35.jpg	11	Side-entry robot
+36.jpg–42.jpg	36	Y800 mold-monitoring system and accessories
+43.jpg	38	Six-axis robot R6-1014/U6-1014
+44.jpg	39	Six-axis robot R6-2017/U6-2017
+45.jpg, 72.jpg	22	Standard hopper dryer
+46.jpg, 67.jpg, 68.jpg	23	Stainless-steel hopper dryer
+47.jpg, 48.jpg, 56.jpg, 57.jpg, 62.jpg	28	NPM low-speed granulator series
+49.jpg	37	Y800 control-box/accessory configuration
+50.jpg, 51.jpg	24	NAL suction-machine series
+52.jpg	13	HRTC hot-runner temperature-controller image
+53.jpg	12	HRTC hot-runner temperature controller
+54.jpg, 55.jpg, 58.jpg, 64.jpg	14	Water-type mold-temperature-controller images
+59.jpg	17	ND series honeycomb rotor dehumidifier
+60.jpg, 61.jpg, 66.jpg	19	Drying/dehumidification-system diagrams
+63.jpg	15	Oil-type mold-temperature controller
+65.jpg	26	Water/air industrial chiller
+69.jpg, 70.jpg	24	NAL suction-machine series
+71.jpg	25	NAL suction-machine series
+73.jpg	20	NSD series honeycomb rotor dehumidifier
+nsd-series-honeycomb-rotor-dehumidifier.jpg	20	NSD series honeycomb rotor dehumidifier
+medium-speed-pulverizer.jpg	30	Medium-speed pulverizer
+strong-fast-granulators.jpg	31	Strong and fast granulators
+color-volume-masterbatch-measuring-machine.jpg	33	Color volume master-batch measuring machine
+vibrating-screener.jpg	34	Vibrating screener
+horizontal-color-mixer.jpg	34	Horizontal color mixer
+vertical-color-mixer.jpg	35	Vertical color mixer
+vertical-stirrer.jpg	35	Vertical stirrer

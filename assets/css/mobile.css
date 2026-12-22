@@ -1,0 +1,86 @@
+html {
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+img,
+video,
+canvas,
+iframe,
+svg {
+  max-width: 100%;
+}
+
+main,
+section,
+header,
+footer,
+nav,
+article,
+form,
+fieldset {
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1,
+  h2,
+  h3,
+  p,
+  a,
+  span,
+  li,
+  dt,
+  dd {
+    overflow-wrap: anywhere;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    max-width: 100%;
+    font-size: 16px;
+  }
+
+  section {
+    scroll-margin-top: 5rem;
+  }
+
+  .overflow-x-auto {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .whitespace-nowrap {
+    white-space: normal !important;
+  }
+
+  #mobile-menu,
+  #mobileMenu {
+    max-height: calc(100vh - 5rem);
+    overflow-y: auto;
+  }
+
+  #site-header .sticky,
+  header.sticky {
+    position: sticky;
+  }
+
+  #productDetailsModal {
+    padding: 0.75rem;
+  }
+
+  #productDetailsModal [role="dialog"] {
+    margin-top: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+}
