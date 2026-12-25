@@ -81,40 +81,38 @@ function renderHeader() {
         </div>
       </nav>
 
-      <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white md:hidden">
-        <div class="mx-auto max-w-7xl px-4 pb-5">
-          ${SITE_CONFIG.navigation.map(item => {
+      <div id="mobile-menu-backdrop" class="mobile-menu-backdrop md:hidden" aria-hidden="true"></div>
+      <aside id="mobile-menu" class="mobile-menu-drawer md:hidden" aria-hidden="true" aria-label="Mobile navigation">
+        <div class="mobile-drawer-head">
+          <img src="${SITE_CONFIG.logo.image}" alt="${SITE_CONFIG.logo.alt}" class="h-10 w-auto rounded bg-white p-1 object-contain">
+          <button id="mobile-menu-close" type="button" aria-label="Close navigation">×</button>
+        </div>
+        <div class="mobile-drawer-links">
+          ${SITE_CONFIG.navigation.map((item, index) => {
             if (item.label === "Products") {
               return `
-                <details class="border-b border-slate-100">
-                  <summary class="flex cursor-pointer list-none items-center justify-between py-4 text-sm font-semibold ${currentPage === item.url ? "text-blue-800" : "text-slate-700"}">
-                    ${item.label}<span aria-hidden="true">⌄</span>
+                <details class="mobile-drawer-product" style="--drawer-index:${index}">
+                  <summary>
+                    <span><small>0${index + 1}</small>${item.label}</span><span aria-hidden="true">⌄</span>
                   </summary>
-                  <div class="pb-3 pl-4">
-                    <a href="hot-runner.html" class="block py-3 text-sm text-slate-600">Hot Runner Systems</a>
-                    <a href="auxiliary-equipment.html" class="block py-3 text-sm text-slate-600">Auxiliary Equipment</a>
-                    <a href="robot-systems.html" class="block py-3 text-sm text-slate-600">Robot Systems</a>
-     
+                  <div class="mobile-drawer-submenu">
+                    <a href="hot-runner.html">Hot Runner Systems</a>
+                    <a href="auxiliary-equipment.html">Auxiliary Equipment</a>
+                    <a href="robot-systems.html">Robot Systems</a>
                   </div>
                 </details>
               `;
             }
 
             return `
-              <a href="${item.url}"
-                class="flex items-center justify-between border-b border-slate-100 py-4 text-sm font-semibold
-                ${currentPage === item.url ? "text-blue-800" : "text-slate-700"}">
-                ${item.label}<span>↗</span>
+              <a href="${item.url}" style="--drawer-index:${index}" class="mobile-drawer-link ${currentPage === item.url ? "is-current" : ""}">
+                <span><small>0${index + 1}</small>${item.label}</span><span aria-hidden="true">→</span>
               </a>
             `;
           }).join("")}
-
-          <a href="contact.html"
-            class="mt-4 flex justify-center rounded bg-blue-950 px-5 py-3 font-bold text-white transition hover:bg-blue-700">
-            Request a Quote
-          </a>
         </div>
-      </div>
+        <a href="contact.html" class="mobile-drawer-cta">Request a Quote <span>→</span></a>
+      </aside>
     </header>
     <a href="https://wa.me/917498714509?text=${encodeURIComponent("Hello BSJ, I would like to make an enquiry.")}"
       target="_blank"
@@ -122,7 +120,9 @@ function renderHeader() {
       class="whatsapp-float"
       aria-label="Chat with BSJ on WhatsApp">
       <span class="whatsapp-pulse" aria-hidden="true"></span>
-      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      <svg viewBox="0 0 32 32" aria-hidden="true" class="h-7 w-7 fill-current">
+        <path d="M16.04 3A12.93 12.93 0 0 0 5.1 22.25L3.3 28.7l6.61-1.73A13 13 0 1 0 16.04 3Zm0 23.63a10.63 10.63 0 0 1-5.42-1.49l-.39-.23-3.92 1.03 1.05-3.82-.25-.4A10.65 10.65 0 1 1 16.04 26.63Zm5.84-7.96c-.32-.16-1.89-.93-2.18-1.04-.29-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65 0 1.56 1.14 3.07 1.3 3.28.16.21 2.24 3.42 5.42 4.79.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37Z"/>
+      </svg>
       <span class="whatsapp-label">WhatsApp</span>
     </a>
   `;

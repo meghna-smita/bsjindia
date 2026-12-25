@@ -9,28 +9,32 @@ document.addEventListener("DOMContentLoaded", () => {
   const year = document.getElementById("current-year");
   if (year) year.textContent = new Date().getFullYear();
 
-  // Mobile navigation
+  // Mobile navigation drawer
   const menuButton = document.getElementById("menu-toggle");
   const mobileMenu = document.getElementById("mobile-menu");
+  const menuClose = document.getElementById("mobile-menu-close");
+  const menuBackdrop = document.getElementById("mobile-menu-backdrop");
 
   if (menuButton && mobileMenu) {
-    menuButton.addEventListener("click", () => {
-      const isOpening = mobileMenu.classList.contains("hidden");
+    const setDrawer = (open) => {
+      mobileMenu.classList.toggle("is-open", open);
+      menuBackdrop?.classList.toggle("is-open", open);
+      menuButton.setAttribute("aria-expanded", String(open));
+      menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+      mobileMenu.setAttribute("aria-hidden", String(!open));
+      menuBackdrop?.setAttribute("aria-hidden", String(!open));
+      document.body.classList.toggle("mobile-drawer-open", open);
+    };
 
-      mobileMenu.classList.toggle("hidden");
-      menuButton.setAttribute("aria-expanded", String(isOpening));
-      menuButton.setAttribute(
-        "aria-label",
-        isOpening ? "Close navigation" : "Open navigation"
-      );
+    menuButton.addEventListener("click", () => setDrawer(!mobileMenu.classList.contains("is-open")));
+    menuClose?.addEventListener("click", () => setDrawer(false));
+    menuBackdrop?.addEventListener("click", () => setDrawer(false));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setDrawer(false);
     });
 
     mobileMenu.querySelectorAll("a").forEach(link => {
-      link.addEventListener("click", () => {
-        mobileMenu.classList.add("hidden");
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Open navigation");
-      });
+      link.addEventListener("click", () => setDrawer(false));
     });
   }
 
@@ -408,7 +412,7 @@ if (reviewsGrid && Array.isArray(SITE_CONFIG.reviews)) {
     const card = document.createElement("article");
 
     card.className =
-      "review-card flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur transition duration-500 hover:-translate-y-2 hover:border-blue-400/40 sm:p-8";
+      "review-card min-w-[85%] snap-start flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur transition duration-500 hover:-translate-y-2 hover:border-blue-400/40 sm:min-w-[48%] lg:min-w-[31.5%] sm:p-8";
 
     // Quote icon
     const quote = document.createElement("div");
@@ -495,4 +499,26 @@ if (reviewsGrid && Array.isArray(SITE_CONFIG.reviews)) {
     card.append(quote, rating, reviewText, person);
     reviewsGrid.appendChild(card);
   });
+
+  const previous = document.getElementById("reviews-prev");
+  const next = document.getElementById("reviews-next");
+  const dots = document.getElementById("reviews-dots");
+  const cards = Array.from(reviewsGrid.children);
+
+  cards.forEach((_, index) => {
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.className = "review-dot";
+    dot.setAttribute("aria-label", `Show review ${index + 1}`);
+    dot.addEventListener("click", () => cards[index]?.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "start" }));
+    dots?.appendChild(dot);
+  });
+
+  const scrollReviews = (direction) => {
+    const card = cards[0];
+    if (!card) return;
+    reviewsGrid.scrollBy({ left: direction * (card.getBoundingClientRect().width + 20), behavior: "smooth" });
+  };
+  previous?.addEventListener("click", () => scrollReviews(-1));
+  next?.addEventListener("click", () => scrollReviews(1));
 }

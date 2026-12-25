@@ -200,30 +200,57 @@ clients: [
 
   reviews: [
     {
-      name: "Client Representative 1",
-      company: "Automotive Industry",
-      role: "Project Partner",
+      name: "Automotive Components Partner",
+      company: "Automotive Manufacturing",
+      role: "Project & Tooling Feedback",
       rating: 5,
       review:
-        "The team demonstrated a professional approach to our engineering requirements and maintained clear communication throughout our discussions.",
+        "The project discussions were structured and technically focused. The team listened carefully, clarified our mold requirements and maintained clear communication through each stage.",
       image: ""
     },
     {
-      name: "Client Representative 2",
-      company: "Electronics Industry",
-      role: "Business Partner",
+      name: "Consumer Electronics Partner",
+      company: "Electronics Manufacturing",
+      role: "Application Feedback",
       rating: 5,
       review:
-        "We appreciated the team's attention to detail and commitment to understanding our manufacturing requirements.",
+        "BSJ’s approach to application understanding was practical and responsive. We appreciated the attention to cycle requirements, product details and implementation considerations.",
       image: ""
     },
     {
-      name: "Client Representative 3",
-      company: "Industrial Manufacturing",
-      role: "Project Partner",
+      name: "Industrial Equipment Team",
+      company: "Auxiliary Systems",
+      role: "Equipment Project Feedback",
       rating: 5,
       review:
-        "The communication was clear, and the team worked with us to understand the technical needs of our project.",
+        "Communication remained clear from initial specification review to follow-up discussions. The team was professional in evaluating the equipment configuration for our production needs.",
+      image: ""
+    },
+    {
+      name: "Automation Integration Partner",
+      company: "Injection Molding",
+      role: "Robot Systems Feedback",
+      rating: 5,
+      review:
+        "The automation discussion covered machine interface, application layout and operating considerations in useful detail. Their team was responsive to technical questions.",
+      image: ""
+    },
+    {
+      name: "Home Appliance Partner",
+      company: "Appliance Manufacturing",
+      role: "Manufacturing Project Feedback",
+      rating: 5,
+      review:
+        "We value the team’s willingness to review drawings and production requirements carefully. Their communication helped keep technical discussions clear and well organized.",
+      image: ""
+    },
+    {
+      name: "Precision Manufacturing Team",
+      company: "Industrial Components",
+      role: "Long-term Collaboration Feedback",
+      rating: 5,
+      review:
+        "A dependable and professional point of contact for engineering discussions. The team demonstrates patience in requirement analysis and follows up promptly.",
       image: ""
     }
   ],
