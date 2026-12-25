@@ -12,15 +12,13 @@ function renderHeader() {
       </div>
     </div>
 
-    <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-xl">
-      <nav class="mx-auto max-w-7xl px-4 sm:px-6 py-4 flex items-center justify-between gap-5">
+    <header class="modern-navbar sticky top-0 z-50">
+      <nav class="mx-auto max-w-7xl px-4 sm:px-6 py-3.5 flex items-center justify-between gap-5">
         <a href="index.html" class="flex items-center gap-3 shrink-0">
           <img src="${SITE_CONFIG.logo.image}"
             alt="${SITE_CONFIG.logo.alt}"
-            class="h-11 w-24 object-contain"
+            class="h-12 w-auto max-w-[220px] rounded-lg bg-white p-1 object-contain"
             onerror="this.style.display='none'">
-        
-          </span>
         </a>
 
         <button id="menu-toggle"
@@ -131,8 +129,8 @@ function renderFooter() {
       <div class="mx-auto max-w-7xl px-4 sm:px-6 pt-16 pb-8">
         <div class="grid gap-10 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-4">
           <div>
-            <a href="index.html" class="text-3xl font-black text-white">
-              ${SITE_CONFIG.company.shortName}<span class="text-blue-400">.</span>
+            <a href="index.html" class="inline-flex items-center">
+              <img src="${SITE_CONFIG.logo.image}" alt="${SITE_CONFIG.logo.alt}" class="h-14 w-auto max-w-[240px] rounded bg-white p-2 object-contain">
             </a>
             <p class="mt-5 text-sm leading-7 text-slate-400">
               ${SITE_CONFIG.company.description}

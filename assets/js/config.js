@@ -1,11 +1,11 @@
 
 const SITE_CONFIG = {
   company: {
-    name: "B.S.J Automation Technology Limited",
+    name: "BSJ Automation Technologies India Private Limited",
     shortName: "BSJ",
     tagline: "Precision Automation. Smarter Manufacturing.",
     description:
-      "Injection mold development and manufacturing for automotive, electronics, smart home and healthcare applications.",
+      "Injection mold development and manufacturing for automotive, electronics, home appliances and healthcare applications.",
     established: 2010,
     employees: 120,
     factoryArea: 10000,
@@ -13,7 +13,7 @@ const SITE_CONFIG = {
   },
 
   contact: {
-    email: "info@bsjinida.com",
+    email: "md@bsjindia.com",
     phone: "+91 7498714509",
     address: "pune, india"
   },
@@ -26,7 +26,7 @@ const SITE_CONFIG = {
 
   logo: {
     image: "./assets/images/bsj.jpeg",
-    alt: "BSJ Automation Technology logo"
+    alt: "BSJ Automation Technologies India Private Limited logo"
   },
 
   images: {
@@ -41,7 +41,6 @@ const SITE_CONFIG = {
     { label: "Home", url: "index.html" },
     { label: "About Us", url: "about.html" },
     { label: "Products", url: "products.html" },
-    { label: "Services", url: "services.html" },
     { label: "Contact Us", url: "contact.html" }
   ],
 
@@ -49,7 +48,7 @@ const SITE_CONFIG = {
     {
       number: "01",
       title: "Injection Molds",
-      category: "Precision Tooling",
+      category: "Precision Engineering",
       description: "Custom injection mold design and manufacturing for industrial applications.",
       image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=85"
     },
@@ -80,7 +79,7 @@ const SITE_CONFIG = {
     {
       number: "01",
       title: "Automotive",
-      description: "Tooling solutions for automotive component manufacturing."
+      description: "Engineering solutions for automotive component manufacturing."
     },
     {
       number: "02",
@@ -89,8 +88,8 @@ const SITE_CONFIG = {
     },
     {
       number: "03",
-      title: "Smart Home",
-      description: "Tooling for smart home and connected product applications."
+      title: "Home Appliances",
+      description: "Engineering for home appliances and connected product applications."
     },
     {
       number: "04",
@@ -168,9 +167,9 @@ clients: [
 
   faqs: [
     {
-      question: "What does B.S.J Tooling Technology Limited specialize in?",
+      question: "What does BSJ Automation Technologies India Private Limited specialize in?",
       answer:
-        "We specialize in injection mold development and manufacturing for automotive, electronics, smart home, and healthcare applications."
+        "We specialize in injection mold development and manufacturing for automotive, electronics, home appliances, and healthcare applications."
     },
     {
       question: "What products and solutions do you offer?",
@@ -180,10 +179,10 @@ clients: [
     {
       question: "Which industries do you serve?",
       answer:
-        "We support manufacturing applications across the automotive, electronics, smart home, and healthcare industries."
+        "We support manufacturing applications across the automotive, electronics, home appliances, and healthcare industries."
     },
     {
-      question: "Can I discuss a custom tooling project with your team?",
+      question: "Can I discuss a custom engineering project with your team?",
       answer:
         "Yes. Contact our team with your project requirements, drawings, or specifications so we can review your enquiry and discuss the next steps."
     },
@@ -206,7 +205,7 @@ clients: [
       role: "Project Partner",
       rating: 5,
       review:
-        "The team demonstrated a professional approach to our tooling requirements and maintained clear communication throughout our discussions.",
+        "The team demonstrated a professional approach to our engineering requirements and maintained clear communication throughout our discussions.",
       image: ""
     },
     {

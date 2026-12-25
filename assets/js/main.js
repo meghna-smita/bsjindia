@@ -315,7 +315,7 @@ if (faqList && Array.isArray(SITE_CONFIG.faqs)) {
     const item = document.createElement("div");
 
     item.className =
-      "faq-item rounded-xl border border-slate-200 bg-white transition duration-300 hover:border-blue-300";
+      "faq-item rounded-xl border border-white/10 bg-white/[0.04] backdrop-blur transition duration-300 hover:border-blue-400/50";
 
     const questionId = `faq-question-${index + 1}`;
     const answerId = `faq-answer-${index + 1}`;
@@ -330,12 +330,12 @@ if (faqList && Array.isArray(SITE_CONFIG.faqs)) {
 
     const questionText = document.createElement("span");
     questionText.className =
-      "text-base font-semibold text-slate-900 sm:text-lg";
+      "text-base font-semibold text-white sm:text-lg";
     questionText.textContent = faq.question;
 
     const iconWrapper = document.createElement("span");
     iconWrapper.className =
-      "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-50 text-blue-800";
+      "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-blue-400/20 bg-blue-500/10 text-blue-300";
 
     const icon = document.createElement("i");
     icon.className = "fa-solid fa-plus";
@@ -351,7 +351,7 @@ if (faqList && Array.isArray(SITE_CONFIG.faqs)) {
     answer.setAttribute("aria-labelledby", questionId);
 
     const answerText = document.createElement("p");
-    answerText.className = "leading-7 text-slate-600";
+    answerText.className = "leading-7 text-slate-300";
     answerText.textContent = faq.answer;
 
     answer.appendChild(answerText);
@@ -373,8 +373,8 @@ if (faqList && Array.isArray(SITE_CONFIG.faqs)) {
         otherIcon.classList.replace("fa-minus", "fa-plus");
 
         otherItem.classList.remove(
-          "border-blue-300",
-          "bg-blue-50/30"
+          "border-blue-400/50",
+          "bg-blue-500/10"
         );
       });
 
@@ -385,8 +385,8 @@ if (faqList && Array.isArray(SITE_CONFIG.faqs)) {
         icon.classList.replace("fa-plus", "fa-minus");
 
         item.classList.add(
-          "border-blue-300",
-          "bg-blue-50/30"
+          "border-blue-400/50",
+          "bg-blue-500/10"
         );
       }
     });
@@ -408,12 +408,12 @@ if (reviewsGrid && Array.isArray(SITE_CONFIG.reviews)) {
     const card = document.createElement("article");
 
     card.className =
-      "flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-lg sm:p-8";
+      "review-card flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur transition duration-500 hover:-translate-y-2 hover:border-blue-400/40 sm:p-8";
 
     // Quote icon
     const quote = document.createElement("div");
     quote.className =
-      "flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-blue-800";
+      "flex h-12 w-12 items-center justify-center rounded-xl border border-blue-400/20 bg-blue-500/10 text-blue-300";
 
     const quoteIcon = document.createElement("i");
     quoteIcon.className = "fa-solid fa-quote-left text-xl";
@@ -446,13 +446,13 @@ if (reviewsGrid && Array.isArray(SITE_CONFIG.reviews)) {
     // Review text
     const reviewText = document.createElement("p");
     reviewText.className =
-      "mt-5 flex-1 text-base leading-8 text-slate-600";
+      "mt-5 flex-1 text-base leading-8 text-slate-300";
     reviewText.textContent = review.review;
 
     // Client details
     const person = document.createElement("div");
     person.className =
-      "mt-7 flex items-center gap-4 border-t border-slate-100 pt-6";
+      "mt-7 flex items-center gap-4 border-t border-white/10 pt-6";
 
     if (review.image) {
       const image = document.createElement("img");
@@ -467,7 +467,7 @@ if (reviewsGrid && Array.isArray(SITE_CONFIG.reviews)) {
     } else {
       const initials = document.createElement("div");
       initials.className =
-        "flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-100 font-bold text-blue-950";
+        "flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-500/20 font-bold text-blue-200";
       initials.textContent = (review.name || "C")
         .trim()
         .charAt(0)
@@ -480,11 +480,11 @@ if (reviewsGrid && Array.isArray(SITE_CONFIG.reviews)) {
     details.className = "min-w-0";
 
     const name = document.createElement("h3");
-    name.className = "font-bold text-slate-950";
+    name.className = "font-bold text-white";
     name.textContent = review.name || "Client";
 
     const role = document.createElement("p");
-    role.className = "mt-1 text-sm text-slate-500";
+    role.className = "mt-1 text-sm text-slate-400";
     role.textContent = [review.role, review.company]
       .filter(Boolean)
       .join(" · ");

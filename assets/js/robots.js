@@ -96,7 +96,7 @@
       const content = document.getElementById("robot-modal-content");
       content.innerHTML = `
         <div class="grid min-h-full sm:grid-cols-[minmax(280px,.75fr)_1.25fr] lg:grid-cols-[minmax(360px,.75fr)_1.25fr]">
-          <div class="flex h-56 items-center justify-center gap-2 overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200 p-4 sm:h-auto sm:min-h-full sm:p-8">
+          <div class="flex h-56 items-center justify-center gap-2 overflow-hidden bg-slate-100 p-4 sm:h-auto sm:min-h-full sm:p-8">
             ${modalImages}
           </div>
           <div class="min-w-0 p-5 pb-8 sm:p-8 lg:px-12 lg:py-10">
@@ -121,17 +121,17 @@
       const machineRange = product.recommended_imm_tonnage || product.imm_size || product.category || "Industrial Robot";
       const feature = product.features?.[0] || product.applications?.[0] || getSummary(product);
       return `
-        <article class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl" id="${escapeHtml(product.id)}">
-          <div class="relative flex h-72 items-center justify-center overflow-hidden bg-slate-100 p-6">
-            <span class="absolute left-5 top-5 rounded-full bg-blue-950 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white">${escapeHtml(product.category || "Robot")}</span>
-            <img src="${image}" alt="${escapeHtml(product.name)}" class="h-full w-full object-contain transition duration-500 group-hover:scale-105" loading="lazy">
+        <article class="catalog-card group flex h-full flex-col" id="${escapeHtml(product.id)}">
+          <div class="catalog-product-stage relative flex h-72 items-center justify-center overflow-hidden">
+            <span class="catalog-status absolute left-5 top-5">${escapeHtml(product.category || "Robot")}</span>
+            <img src="${image}" alt="${escapeHtml(product.name)}" class="catalog-product-image h-full w-full object-contain p-4" loading="lazy">
           </div>
           <div class="flex flex-1 flex-col p-6">
-            <p class="text-xs font-bold uppercase tracking-[0.16em] text-blue-700">${escapeHtml(machineRange)}</p>
-            <h3 class="mt-3 text-xl font-bold leading-snug text-slate-950">${escapeHtml(product.name)}</h3>
-            <p class="mt-4 flex-1 text-sm leading-7 text-slate-600">${escapeHtml(feature)}</p>
-            <button type="button" data-robot-index="${index}" class="mt-6 inline-flex items-center justify-between rounded-lg bg-blue-700 px-5 py-3.5 font-bold text-white transition hover:bg-blue-800">
-              View Details <span aria-hidden="true">→</span>
+            <p class="text-xs font-bold uppercase tracking-[0.16em] text-blue-300">${escapeHtml(machineRange)}</p>
+            <h3 class="mt-3 text-xl font-bold leading-snug text-white">${escapeHtml(product.name)}</h3>
+            <p class="mt-4 flex-1 text-sm leading-7 text-slate-400">${escapeHtml(feature)}</p>
+            <button type="button" data-robot-index="${index}" class="catalog-action mt-6">
+              View Details
             </button>
           </div>
         </article>`;

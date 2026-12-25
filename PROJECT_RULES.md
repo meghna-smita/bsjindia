@@ -1,8 +1,8 @@
-# PROJECT RULES — BSJ TOOLING TECHNOLOGY WEBSITE
+# PROJECT RULES — BSJ ENGINEERING TECHNOLOGY WEBSITE
 
 ## 1. Project Identity
 
-**Company:** B.S.J Tooling Technology Limited
+**Company:** BSJ Automation Technologies India Private Limited
 **Website:** Corporate industrial manufacturing website
 **Location:** Dongguan, Guangdong, China
 **Established:** 2010
@@ -15,7 +15,7 @@ The company develops and manufactures injection molds for industrial application
 
 - Automotive
 - Electronics
-- Smart Home
+- Home Appliances
 - Healthcare
 
 ### Product Categories
@@ -316,4 +316,4 @@ Before providing code, verify:
 - [ ] No company facts or contact details have been invented.
 - [ ] The response contains complete files when complete files were requested.
 
-**Final instruction:** Treat this document as the permanent baseline for the BSJ Tooling Technology website. Maintain continuity across future changes. Modify the project only as requested, and never make unrelated design or architecture changes.
+**Final instruction:** Treat this document as the permanent baseline for the BSJ Automation Technologies India Private Limited website. Maintain continuity across future changes. Modify the project only as requested, and never make unrelated design or architecture changes.

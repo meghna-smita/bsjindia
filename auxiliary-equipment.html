@@ -6,9 +6,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>BSJ Automation Technology Limited | Industrial Auxiliary Equipment</title>
+  <title>BSJ Automation Technologies India Private Limited | Industrial Auxiliary Equipment</title>
 
-  <meta name="description" content="Explore BSJ Automation Technology's industrial auxiliary equipment, including mold temperature controllers, dehumidifiers, dryers, chillers, granulators and mixers.">
+  <meta name="description" content="Explore BSJ Automation Technologies India Private Limited's industrial auxiliary equipment, including mold temperature controllers, dehumidifiers, dryers, chillers, granulators and mixers.">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="assets/js/config.js" defer></script>
@@ -221,12 +221,12 @@
 
       <div class="grid lg:grid-cols-2">
 
-        <div class="min-h-[340px] bg-slate-100 p-6 sm:p-10 lg:min-h-[680px]">
+        <div class="product-photo-stage min-h-[340px] bg-slate-950 p-6 sm:p-10 lg:min-h-[680px]">
           <img
             id="productDetailsImage"
             src=""
             alt=""
-            class="h-full w-full object-contain">
+            class="product-photo h-full w-full object-contain">
         </div>
 
         <div class="p-7 sm:p-10 lg:p-12">
@@ -384,7 +384,7 @@
 
           <img
             src="./assets/images/bsj_automation_technology_logo.png"
-            alt="BSJ Automation Technology"
+            alt="BSJ Automation Technologies India Private Limited"
             class="h-14 w-auto object-contain mb-6"
           >
 
@@ -447,7 +447,7 @@
 
       <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between gap-4 text-xs text-slate-500">
 
-        <p>© <span id="currentYear"></span> BSJ Automation Technology Limited. All rights reserved.</p>
+        <p>© <span id="currentYear"></span> BSJ Automation Technologies India Private Limited. All rights reserved.</p>
 
         <p>Precision Automation. Smarter Manufacturing.</p>
 
@@ -507,7 +507,7 @@ function createProductCard(product) {
         src="${product.image}"
         alt="${product.imageAlt}"
         loading="lazy"
-        class="w-full h-full object-contain p-6 transition-transform duration-700 group-hover:scale-105"
+        class="catalog-product-image w-full h-full object-contain p-6"
         onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
       >
 
@@ -527,28 +527,28 @@ function createProductCard(product) {
   return `
     <article
       id="product-${product.id}"
-      class="product-card group bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-2xl hover:border-brand-blue/40 transition-all duration-500">
+      class="catalog-card group">
 
       <!-- PRODUCT IMAGE -->
-      <div class="relative h-[330px] md:h-[390px] overflow-hidden bg-slate-100 flex items-center justify-center">
+      <div class="catalog-product-stage relative h-[330px] md:h-[390px] overflow-hidden flex items-center justify-center">
 
         ${imageContent}
 
-        <span class="absolute top-5 left-5 bg-brand-navy text-white px-4 py-2 text-xs font-extrabold uppercase tracking-wider rounded">
+        <span class="catalog-status absolute top-5 left-5">
           ${product.categoryName}
         </span>
 
       </div>
 
       <!-- PRODUCT DETAILS -->
-      <div class="p-7 md:p-8">
+      <div class="p-7 md:p-8 text-white">
 
-        <p class="text-xs uppercase tracking-[.18em] font-extrabold text-brand-blue mb-3">
+        <p class="text-xs uppercase tracking-[.18em] font-extrabold text-blue-300 mb-3">
           BSJ Industrial Equipment
         </p>
 
         <!-- PRODUCT NAME -->
-        <h3 class="text-xl md:text-2xl font-extrabold text-brand-navy leading-snug">
+        <h3 class="text-xl md:text-2xl font-extrabold text-white leading-snug">
           ${product.name}
         </h3>
 
@@ -557,15 +557,11 @@ function createProductCard(product) {
           type="button"
           data-product-details="${product.id}"
           aria-haspopup="dialog"
-          class="mt-6 inline-flex items-center justify-center gap-3 bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm px-6 py-4 rounded-lg whitespace-nowrap transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-blue-200">
+          class="catalog-action mt-6 w-full px-6 py-4 whitespace-nowrap">
 
           View Details
 
-          <span class="text-brand-amber text-lg">→</span>
-
         </button>
-
-        <div class="h-1 w-16 bg-brand-amber mt-7 transition-all duration-500 group-hover:w-28"></div>
 
       </div>
 
@@ -724,5 +720,6 @@ function createProductCard(product) {
 
   </script>
 
+  <script src="./assets/js/product-background.js" defer></script>
 </body>
 </html>
