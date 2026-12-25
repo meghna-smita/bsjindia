@@ -27,7 +27,7 @@
   <div id="site-header"></div>
 
   <main>
-    <section id="home-slider" class="home-slider-modern relative isolate min-h-[680px] overflow-hidden bg-slate-950 lg:min-h-[760px]" aria-roledescription="carousel" aria-label="Featured BSJ products">
+    <section id="home-slider" class="home-slider-modern relative isolate min-h-[860px] overflow-hidden bg-slate-950 lg:min-h-[760px]" aria-roledescription="carousel" aria-label="Featured BSJ products">
       <div class="absolute inset-0" aria-hidden="true">
         <div class="absolute inset-0 bg-[radial-gradient(circle_at_75%_35%,rgba(59,130,246,.22),transparent_38%),linear-gradient(115deg,#020617_8%,rgba(15,23,42,.96)_48%,rgba(30,64,175,.38)_100%)]"></div>
         <div class="absolute inset-0 opacity-[0.12]" style="background-image:linear-gradient(rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.16) 1px,transparent 1px);background-size:72px 72px"></div>
@@ -36,7 +36,7 @@
       </div>
 
       <div class="home-slide absolute inset-0 transition-all duration-700" data-slide="0" aria-hidden="false">
-        <div class="mx-auto grid min-h-[680px] max-w-7xl items-center gap-10 px-4 py-20 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:py-24">
+        <div class="mobile-slider-layout mx-auto grid min-h-[860px] max-w-7xl content-center gap-5 px-4 py-12 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:gap-10 lg:py-24">
           <div class="relative z-10 max-w-3xl">
             <p class="mb-7 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[.22em] text-blue-200">
               <span class="h-px w-10 bg-amber-400"></span>
@@ -49,7 +49,7 @@
               <a href="contact.html?product=Hot%20Runner%20Systems" class="rounded border border-white/40 px-6 py-4 font-bold text-white transition duration-300 hover:bg-white hover:text-slate-950">Request a Quote</a>
             </div>
           </div>
-          <div class="slider-product-stage relative hidden lg:block">
+          <div class="slider-product-stage relative block lg:block">
             <div class="absolute -inset-10 rounded-full bg-blue-500/10 blur-3xl"></div>
             <img src="assets/images/hot-runner-dashboard.png" alt="Hot runner system" class="slider-product-image relative mx-auto max-h-[430px] w-full object-contain">
           </div>
@@ -57,7 +57,7 @@
       </div>
 
       <div class="home-slide absolute inset-0 translate-x-full opacity-0 transition-all duration-700" data-slide="1" aria-hidden="true">
-        <div class="mx-auto grid min-h-[680px] max-w-7xl items-center gap-10 px-4 py-20 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:py-24">
+        <div class="mobile-slider-layout mx-auto grid min-h-[860px] max-w-7xl content-center gap-5 px-4 py-12 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:gap-10 lg:py-24">
           <div class="relative z-10 max-w-3xl">
             <p class="mb-7 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[.22em] text-blue-200">
               <span class="h-px w-10 bg-amber-400"></span>
@@ -70,7 +70,7 @@
               <a href="contact.html?product=Robot%20Systems" class="rounded border border-white/40 px-6 py-4 font-bold text-white transition duration-300 hover:bg-white hover:text-slate-950">Request a Quote</a>
             </div>
           </div>
-          <div class="slider-product-stage relative hidden lg:block">
+          <div class="slider-product-stage relative block lg:block">
             <div class="absolute -inset-10 rounded-full bg-blue-500/10 blur-3xl"></div>
             <img src="assets/images/robo.png" alt="Industrial robot system" class="slider-product-image relative mx-auto max-h-[480px] w-full object-contain">
           </div>
@@ -78,7 +78,7 @@
       </div>
 
       <div class="home-slide absolute inset-0 translate-x-full opacity-0 transition-all duration-700" data-slide="2" aria-hidden="true">
-        <div class="mx-auto grid min-h-[680px] max-w-7xl items-center gap-10 px-4 py-20 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:py-24">
+        <div class="mobile-slider-layout mx-auto grid min-h-[860px] max-w-7xl content-center gap-5 px-4 py-12 sm:px-6 lg:min-h-[760px] lg:grid-cols-[1.08fr_.92fr] lg:gap-10 lg:py-24">
           <div class="relative z-10 max-w-3xl">
             <p class="mb-7 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[.22em] text-blue-200">
               <span class="h-px w-10 bg-amber-400"></span>
@@ -91,7 +91,7 @@
               <a href="contact.html?product=Auxiliary%20Equipment" class="rounded border border-white/40 px-6 py-4 font-bold text-white transition duration-300 hover:bg-white hover:text-slate-950">Request a Quote</a>
             </div>
           </div>
-          <div class="slider-product-stage relative hidden lg:block">
+          <div class="slider-product-stage relative block lg:block">
             <div class="absolute -inset-10 rounded-full bg-blue-500/10 blur-3xl"></div>
             <img src="assets/images/auxl.png" alt="Auxiliary production equipment" class="slider-product-image relative mx-auto max-h-[480px] w-full object-contain">
           </div>
@@ -333,158 +333,7 @@
       <span class="h-px w-12 bg-blue-200"></span>
     </div>
 
-    <!-- Logo marquee -->
-    <div class="relative overflow-hidden"
-         onmouseenter="this.querySelector('#bsj-logo-track').style.animationPlayState='paused'"
-         onmouseleave="this.querySelector('#bsj-logo-track').style.animationPlayState='running'">
-
-      <!-- Side fade -->
-      <div class="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#091524] to-transparent sm:w-24"></div>
-      <div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-[#091524] to-transparent sm:w-24"></div>
-
-      <div id="bsj-logo-track" class="flex w-max gap-5 py-5">
-
-        <!-- Original group -->
-        <div class="flex shrink-0 gap-5">
-
-          <!-- Continental -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/continental/000000"
-                 alt="Continental logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>Continental</span>
-          </div>
-
-          <!-- Valeo -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/valeo/00529B"
-                 alt="Valeo logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>Valeo</span>
-          </div>
-
-          <!-- Foxconn -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/foxconn/000000"
-                 alt="Foxconn logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>Foxconn</span>
-          </div>
-
-          <!-- LEGO -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/lego/E3000B"
-                 alt="LEGO logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>LEGO</span>
-          </div>
-
-          <!-- Philips -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/philips/0050A4"
-                 alt="Philips logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>Philips</span>
-          </div>
-
-          <!-- Amazon -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/amazon/000000"
-                 alt="Amazon logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>Amazon</span>
-          </div>
-
-          <!-- Luxshare -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/luxshare/00529B"
-                 alt="Luxshare ICT logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>Luxshare ICT</span>
-          </div>
-
-          <!-- Sunwoda -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/sunwoda/008B75"
-                 alt="Sunwoda logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>Sunwoda</span>
-          </div>
-
-          <!-- Unilever -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/unilever/1F36C7"
-                 alt="Unilever logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>Unilever</span>
-          </div>
-
-          <!-- P&G -->
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/proctergamble/003DA5"
-                 alt="P&G logo" loading="lazy"
-                 onerror="bsjLogoFallback(this)">
-            <span>P&amp;G</span>
-          </div>
-
-        </div>
-
-        <!-- Duplicate group for continuous scrolling -->
-        <div class="flex shrink-0 gap-5" aria-hidden="true">
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/continental/000000" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>Continental</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/valeo/00529B" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>Valeo</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/foxconn/000000" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>Foxconn</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/lego/E3000B" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>LEGO</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/philips/0050A4" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>Philips</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/amazon/000000" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>Amazon</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/luxshare/00529B" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>Luxshare ICT</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/sunwoda/008B75" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>Sunwoda</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/unilever/1F36C7" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>Unilever</span>
-          </div>
-
-          <div class="bsj-logo-card">
-            <img src="https://cdn.simpleicons.org/proctergamble/003DA5" alt="" loading="lazy" onerror="bsjLogoFallback(this)">
-            <span>P&amp;G</span>
-          </div>
-
-        </div>
-      </div>
-    </div>
+    <div id="bsj-client-grid" class="bsj-client-grid" aria-label="BSJ client logos"></div>
 
     <!-- Bottom message -->
     <div class="mt-12 flex flex-col items-center justify-center gap-3 text-center sm:flex-row">
@@ -506,30 +355,33 @@
 <style>
   .bsj-logo-card {
     display: flex;
-    width: 190px;
-    height: 135px;
+    width: 100%;
+    min-width: 0;
+    height: 150px;
     flex-shrink: 0;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 13px;
-    border: 1px solid rgba(148,163,184,.22);
-    border-radius: 16px;
-    background: #fff;
+    gap: 8px;
+    border: 1px solid rgba(148,163,184,.18);
+    border-radius: 14px;
+    background: linear-gradient(145deg, #fff 0%, #f8fafc 100%);
     padding: 20px;
-    transition: transform 350ms ease, border-color 350ms ease,
-                box-shadow 350ms ease;
+    box-shadow: 0 12px 32px rgba(2,6,23,.14);
+    transition: transform 350ms cubic-bezier(.2,.8,.2,1), border-color 350ms ease,
+                box-shadow 350ms ease, background 350ms ease;
   }
 
   .bsj-logo-card:hover {
-    transform: translateY(-7px);
-    border-color: #93c5fd;
-    box-shadow: 0 15px 35px rgba(30, 64, 175, 0.10);
+    transform: translateY(-8px) scale(1.025);
+    border-color: #60a5fa;
+    background: #fff;
+    box-shadow: 0 18px 45px rgba(37,99,235,.22);
   }
 
   .bsj-logo-card img {
     width: 130px;
-    height: 55px;
+    height: 46px;
     object-fit: contain;
     filter: none;
     opacity: 1;
@@ -549,35 +401,59 @@
     text-align: center;
   }
 
-  #bsj-logo-track {
-    animation: bsj-logo-scroll 42s linear infinite;
+  .bsj-client-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    border-top: 1px solid rgba(148,163,184,.12);
+    border-bottom: 1px solid rgba(148,163,184,.12);
+    padding: 28px 0;
   }
 
-  @keyframes bsj-logo-scroll {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      transform: translateX(-50%);
-    }
+  .bsj-client-grid .bsj-logo-card {
+    animation: bsj-client-enter 650ms cubic-bezier(.2,.8,.2,1) both;
+  }
+
+  .bsj-client-grid .bsj-logo-card:nth-child(4n + 2) { animation-delay: 70ms; }
+  .bsj-client-grid .bsj-logo-card:nth-child(4n + 3) { animation-delay: 140ms; }
+  .bsj-client-grid .bsj-logo-card:nth-child(4n + 4) { animation-delay: 210ms; }
+
+  @keyframes bsj-client-enter {
+    from { opacity: 0; transform: translateY(18px) scale(.96); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
   }
 
   @media (max-width: 640px) {
+    .bsj-client-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 7px;
+      padding: 14px 0;
+    }
+
     .bsj-logo-card {
-      width: 155px;
-      height: 120px;
+      height: 72px;
+      gap: 3px;
+      border-radius: 9px;
+      padding: 5px;
     }
 
     .bsj-logo-card img {
-      max-width: 110px;
+      width: 58px;
+      height: 34px;
+      max-width: 58px;
+    }
+
+    .bsj-logo-card span {
+      max-width: 64px;
+      overflow: hidden;
+      font-size: 7px;
+      line-height: 1.1;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    #bsj-logo-track {
-      animation: none;
-    }
-
     .bsj-logo-card,
     .bsj-logo-card img {
       transition: none;
@@ -587,6 +463,53 @@
 
 <!-- ================= LOGO FALLBACK SCRIPT ================= -->
 <script>
+  (() => {
+    const clients = [
+      ["Amazon", "01.png"],
+      ["Audi", "02.jpg"],
+      ["Cisco", "03.jpg"],
+      ["Ford", "04.jpg"],
+      ["GM", "05.jpg"],
+      ["Xiaomi", "06.jpg"],
+      ["Foxconn", "07.png"],
+      ["Sunwoda", "08.jpg"],
+      ["Hinser Tech", "09.png"],
+      ["Mercedes-Benz", "10.jpg"],
+      ["Nissan", "11.jpg"],
+      ["Decathlon", "12.jpg"],
+      ["Midea", "13.jpg"],
+      ["Panasonic", "14.jpg"],
+      ["LEGO", "15.png"],
+      ["P&G", "16.png"],
+      ["BMW", "17.jpg"],
+      ["Volkswagen", "18.jpg"],
+      ["Continental", "19.png"],
+      ["Philips", "20.png"],
+      ["Valeo", "21.jpg"],
+      ["Luxshare ICT", "22.png"],
+      ["Unilever", "23.png"]
+    ];
+
+    const grid = document.getElementById("bsj-client-grid");
+    if (!grid) return;
+
+    clients.forEach(([name, file]) => {
+      const card = document.createElement("div");
+      card.className = "bsj-logo-card";
+
+      const image = document.createElement("img");
+      image.src = `assets/images/clients/client-${file}`;
+      image.alt = `${name} logo`;
+      image.loading = "lazy";
+      image.onerror = () => bsjLogoFallback(image);
+
+      const label = document.createElement("span");
+      label.textContent = name;
+      card.append(image, label);
+      grid.appendChild(card);
+    });
+  })();
+
   function bsjLogoFallback(img) {
     img.style.display = "none";
 
@@ -733,10 +656,16 @@
 
           if (slideIndex === activeIndex) {
             slide.classList.add("translate-x-0", "opacity-100");
+            slide.style.transform = "translateX(0) rotateY(0deg) translateZ(0)";
+            slide.style.filter = "none";
           } else if (slideIndex < activeIndex) {
             slide.classList.add("-translate-x-full", "opacity-0");
+            slide.style.transform = "translateX(-18%) rotateY(38deg) translateZ(-140px)";
+            slide.style.filter = "brightness(.72)";
           } else {
             slide.classList.add("translate-x-full", "opacity-0");
+            slide.style.transform = "translateX(18%) rotateY(-38deg) translateZ(-140px)";
+            slide.style.filter = "brightness(.72)";
           }
         });
 

@@ -69,7 +69,7 @@
         ? product.images
         : [image];
       const modalImages = images.map((source) => `
-        <img src="${escapeHtml(source)}" alt="${escapeHtml(product.name)}" class="h-full min-w-0 flex-1 object-contain drop-shadow-xl">`).join("");
+        <img src="${escapeHtml(source)}" alt="${escapeHtml(product.name)}" class="h-full min-w-0 flex-1 object-contain">`).join("");
       const excluded = new Set(["id", "name", "category", "pages", "models", "images"]);
       const detailSections = Object.entries(product)
         .filter(([key, value]) => !excluded.has(key) && value !== undefined && value !== null && !(Array.isArray(value) && value.length === 0))
@@ -96,7 +96,7 @@
       const content = document.getElementById("robot-modal-content");
       content.innerHTML = `
         <div class="grid min-h-full sm:grid-cols-[minmax(280px,.75fr)_1.25fr] lg:grid-cols-[minmax(360px,.75fr)_1.25fr]">
-          <div class="flex h-56 items-center justify-center gap-2 overflow-hidden bg-slate-100 p-4 sm:h-auto sm:min-h-full sm:p-8">
+          <div class="flex h-56 items-center justify-center gap-2 overflow-hidden bg-white p-4 sm:h-auto sm:min-h-full sm:p-8">
             ${modalImages}
           </div>
           <div class="min-w-0 p-5 pb-8 sm:p-8 lg:px-12 lg:py-10">

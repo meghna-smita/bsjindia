@@ -116,6 +116,15 @@ function renderHeader() {
         </div>
       </div>
     </header>
+    <a href="https://wa.me/917498714509?text=${encodeURIComponent("Hello BSJ, I would like to make an enquiry.")}"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="whatsapp-float"
+      aria-label="Chat with BSJ on WhatsApp">
+      <span class="whatsapp-pulse" aria-hidden="true"></span>
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      <span class="whatsapp-label">WhatsApp</span>
+    </a>
   `;
 }
 
